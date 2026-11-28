@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 366,
-  "updatedAt": "2026-11-28T16:55:35.419Z",
+  "totalPulls": 367,
+  "updatedAt": "2026-11-28T22:39:36.565Z",
   "lastPull": {
-    "id": 844,
-    "name": "sandaconda",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/844.png",
+    "id": 886,
+    "name": "drakloak",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/886.png",
     "types": [
-      "ground"
+      "dragon",
+      "ghost"
     ],
-    "totalStats": 510,
-    "grade": "SR",
-    "pulledAt": "2026-11-28T16:55:35.419Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-11-28T22:39:36.565Z"
   },
   "pulls": [
+    {
+      "id": 886,
+      "name": "drakloak",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/886.png",
+      "types": [
+        "dragon",
+        "ghost"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-11-28T22:39:36.565Z"
+    },
     {
       "id": 844,
       "name": "sandaconda",
@@ -115,18 +128,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-11-25T23:26:40.707Z"
-    },
-    {
-      "id": 596,
-      "name": "galvantula",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/596.png",
-      "types": [
-        "bug",
-        "electric"
-      ],
-      "totalStats": 472,
-      "grade": "R",
-      "pulledAt": "2026-11-25T14:53:26.588Z"
     }
   ],
   "pokemon": {
@@ -4271,10 +4272,10 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-11-05T01:50:41.546Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T01:50:41.546Z",
-      "lastPulledAt": "2026-11-05T01:50:41.546Z"
+      "lastPulledAt": "2026-11-28T22:39:36.565Z"
     },
     "890": {
       "id": 890,
