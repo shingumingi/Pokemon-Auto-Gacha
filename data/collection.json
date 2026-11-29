@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 369,
-  "updatedAt": "2026-11-29T12:04:51.976Z",
+  "totalPulls": 370,
+  "updatedAt": "2026-11-29T20:24:28.798Z",
   "lastPull": {
-    "id": 183,
-    "name": "marill",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/183.png",
+    "id": 242,
+    "name": "blissey",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png",
     "types": [
-      "water",
-      "fairy"
+      "normal"
     ],
-    "totalStats": 250,
-    "grade": "N",
-    "pulledAt": "2026-11-29T12:04:51.976Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-11-29T20:24:28.798Z"
   },
   "pulls": [
+    {
+      "id": 242,
+      "name": "blissey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T20:24:28.798Z"
+    },
     {
       "id": 183,
       "name": "marill",
@@ -117,17 +127,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-11-26T23:56:21.424Z"
-    },
-    {
-      "id": 466,
-      "name": "electivire",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/466.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-11-26T15:26:30.905Z"
     }
   ],
   "pokemon": {
@@ -1243,6 +1242,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T05:33:04.500Z",
       "lastPulledAt": "2026-09-21T05:33:04.500Z"
+    },
+    "242": {
+      "id": 242,
+      "name": "blissey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T20:24:28.798Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T20:24:28.798Z",
+      "lastPulledAt": "2026-11-29T20:24:28.798Z"
     },
     "251": {
       "id": 251,
