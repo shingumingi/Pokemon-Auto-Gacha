@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 367,
-  "updatedAt": "2026-11-28T22:39:36.565Z",
+  "totalPulls": 368,
+  "updatedAt": "2026-11-29T03:15:44.723Z",
   "lastPull": {
-    "id": 886,
-    "name": "drakloak",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/886.png",
+    "id": 597,
+    "name": "ferroseed",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png",
     "types": [
-      "dragon",
-      "ghost"
+      "grass",
+      "steel"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-11-28T22:39:36.565Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-11-29T03:15:44.723Z"
   },
   "pulls": [
+    {
+      "id": 597,
+      "name": "ferroseed",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png",
+      "types": [
+        "grass",
+        "steel"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-11-29T03:15:44.723Z"
+    },
     {
       "id": 886,
       "name": "drakloak",
@@ -116,18 +128,6 @@
       "totalStats": 528,
       "grade": "SR",
       "pulledAt": "2026-11-26T05:17:24.489Z"
-    },
-    {
-      "id": 791,
-      "name": "solgaleo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png",
-      "types": [
-        "psychic",
-        "steel"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-11-25T23:26:40.707Z"
     }
   ],
   "pokemon": {
@@ -2664,10 +2664,10 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-10-13T07:58:47.559Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-13T07:58:47.559Z",
-      "lastPulledAt": "2026-10-13T07:58:47.559Z"
+      "lastPulledAt": "2026-11-29T03:15:44.723Z"
     },
     "603": {
       "id": 603,
