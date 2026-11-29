@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 368,
-  "updatedAt": "2026-11-29T03:15:44.723Z",
+  "totalPulls": 369,
+  "updatedAt": "2026-11-29T12:04:51.976Z",
   "lastPull": {
-    "id": 597,
-    "name": "ferroseed",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png",
+    "id": 183,
+    "name": "marill",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/183.png",
     "types": [
-      "grass",
-      "steel"
+      "water",
+      "fairy"
     ],
-    "totalStats": 305,
+    "totalStats": 250,
     "grade": "N",
-    "pulledAt": "2026-11-29T03:15:44.723Z"
+    "pulledAt": "2026-11-29T12:04:51.976Z"
   },
   "pulls": [
+    {
+      "id": 183,
+      "name": "marill",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/183.png",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-11-29T12:04:51.976Z"
+    },
     {
       "id": 597,
       "name": "ferroseed",
@@ -116,18 +128,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-11-26T15:26:30.905Z"
-    },
-    {
-      "id": 500,
-      "name": "emboar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
-      "types": [
-        "fire",
-        "fighting"
-      ],
-      "totalStats": 528,
-      "grade": "SR",
-      "pulledAt": "2026-11-26T05:17:24.489Z"
     }
   ],
   "pokemon": {
@@ -947,10 +947,10 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-09-28T01:42:25.109Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T01:42:25.109Z",
-      "lastPulledAt": "2026-10-30T01:42:01.012Z"
+      "lastPulledAt": "2026-11-29T12:04:51.976Z"
     },
     "190": {
       "id": 190,
