@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 372,
-  "updatedAt": "2026-11-30T11:28:16.191Z",
+  "totalPulls": 373,
+  "updatedAt": "2026-12-01T00:16:03.528Z",
   "lastPull": {
-    "id": 6,
-    "name": "charizard",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+    "id": 103,
+    "name": "exeggutor",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
     "types": [
-      "fire",
-      "flying"
+      "grass",
+      "psychic"
     ],
-    "totalStats": 534,
+    "totalStats": 530,
     "grade": "SR",
-    "pulledAt": "2026-11-30T11:28:16.191Z"
+    "pulledAt": "2026-12-01T00:16:03.528Z"
   },
   "pulls": [
+    {
+      "id": 103,
+      "name": "exeggutor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-01T00:16:03.528Z"
+    },
     {
       "id": 6,
       "name": "charizard",
@@ -118,17 +130,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-11-28T00:24:59.907Z"
-    },
-    {
-      "id": 5,
-      "name": "charmeleon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-11-27T16:59:43.805Z"
     }
   ],
   "pokemon": {
@@ -627,6 +628,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-11T10:47:11.738Z",
       "lastPulledAt": "2026-11-11T10:47:11.738Z"
+    },
+    "103": {
+      "id": 103,
+      "name": "exeggutor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-01T00:16:03.528Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-01T00:16:03.528Z",
+      "lastPulledAt": "2026-12-01T00:16:03.528Z"
     },
     "105": {
       "id": 105,
