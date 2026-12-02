@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 374,
-  "updatedAt": "2026-12-01T16:12:59.525Z",
+  "totalPulls": 375,
+  "updatedAt": "2026-12-02T13:55:20.181Z",
   "lastPull": {
-    "id": 943,
-    "name": "mabosstiff",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
+    "id": 136,
+    "name": "flareon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
     "types": [
-      "dark"
+      "fire"
     ],
-    "totalStats": 505,
+    "totalStats": 525,
     "grade": "SR",
-    "pulledAt": "2026-12-01T16:12:59.525Z"
+    "pulledAt": "2026-12-02T13:55:20.181Z"
   },
   "pulls": [
+    {
+      "id": 136,
+      "name": "flareon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-02T13:55:20.181Z"
+    },
     {
       "id": 943,
       "name": "mabosstiff",
@@ -118,17 +129,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-11-28T16:55:35.419Z"
-    },
-    {
-      "id": 299,
-      "name": "nosepass",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/299.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 375,
-      "grade": "N",
-      "pulledAt": "2026-11-28T08:13:56.133Z"
     }
   ],
   "pokemon": {
@@ -751,6 +751,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-18T19:28:47.116Z",
       "lastPulledAt": "2026-11-18T19:28:47.116Z"
+    },
+    "136": {
+      "id": 136,
+      "name": "flareon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-02T13:55:20.181Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-02T13:55:20.181Z",
+      "lastPulledAt": "2026-12-02T13:55:20.181Z"
     },
     "137": {
       "id": 137,
