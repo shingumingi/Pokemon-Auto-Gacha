@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 375,
-  "updatedAt": "2026-12-02T13:55:20.181Z",
+  "totalPulls": 376,
+  "updatedAt": "2026-12-03T16:13:35.259Z",
   "lastPull": {
-    "id": 136,
-    "name": "flareon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+    "id": 775,
+    "name": "komala",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png",
     "types": [
-      "fire"
+      "normal"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-02T13:55:20.181Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-12-03T16:13:35.259Z"
   },
   "pulls": [
+    {
+      "id": 775,
+      "name": "komala",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-03T16:13:35.259Z"
+    },
     {
       "id": 136,
       "name": "flareon",
@@ -118,17 +129,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-11-28T22:39:36.565Z"
-    },
-    {
-      "id": 844,
-      "name": "sandaconda",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/844.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-11-28T16:55:35.419Z"
     }
   ],
   "pokemon": {
@@ -3758,10 +3758,10 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-11-22T03:19:52.724Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-22T03:19:52.724Z",
-      "lastPulledAt": "2026-11-22T03:19:52.724Z"
+      "lastPulledAt": "2026-12-03T16:13:35.259Z"
     },
     "782": {
       "id": 782,
