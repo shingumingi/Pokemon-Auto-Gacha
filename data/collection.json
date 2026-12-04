@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 377,
-  "updatedAt": "2026-12-04T08:56:42.561Z",
+  "totalPulls": 378,
+  "updatedAt": "2026-12-04T17:42:48.412Z",
   "lastPull": {
-    "id": 133,
-    "name": "eevee",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "id": 776,
+    "name": "turtonator",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
     "types": [
-      "normal"
+      "fire",
+      "dragon"
     ],
-    "totalStats": 325,
-    "grade": "N",
-    "pulledAt": "2026-12-04T08:56:42.561Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-04T17:42:48.412Z"
   },
   "pulls": [
+    {
+      "id": 776,
+      "name": "turtonator",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-04T17:42:48.412Z"
+    },
     {
       "id": 133,
       "name": "eevee",
@@ -116,18 +129,6 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-11-29T12:04:51.976Z"
-    },
-    {
-      "id": 597,
-      "name": "ferroseed",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png",
-      "types": [
-        "grass",
-        "steel"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-11-29T03:15:44.723Z"
     }
   ],
   "pokemon": {
@@ -3776,6 +3777,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-22T03:19:52.724Z",
       "lastPulledAt": "2026-12-03T16:13:35.259Z"
+    },
+    "776": {
+      "id": 776,
+      "name": "turtonator",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-04T17:42:48.412Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T17:42:48.412Z",
+      "lastPulledAt": "2026-12-04T17:42:48.412Z"
     },
     "782": {
       "id": 782,
