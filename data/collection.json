@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 376,
-  "updatedAt": "2026-12-03T16:13:35.259Z",
+  "totalPulls": 377,
+  "updatedAt": "2026-12-04T08:56:42.561Z",
   "lastPull": {
-    "id": 775,
-    "name": "komala",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png",
+    "id": 133,
+    "name": "eevee",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
     "types": [
       "normal"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-03T16:13:35.259Z"
+    "totalStats": 325,
+    "grade": "N",
+    "pulledAt": "2026-12-04T08:56:42.561Z"
   },
   "pulls": [
+    {
+      "id": 133,
+      "name": "eevee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-04T08:56:42.561Z"
+    },
     {
       "id": 775,
       "name": "komala",
@@ -117,18 +128,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-11-29T03:15:44.723Z"
-    },
-    {
-      "id": 886,
-      "name": "drakloak",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/886.png",
-      "types": [
-        "dragon",
-        "ghost"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-11-28T22:39:36.565Z"
     }
   ],
   "pokemon": {
@@ -751,6 +750,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-18T19:28:47.116Z",
       "lastPulledAt": "2026-11-18T19:28:47.116Z"
+    },
+    "133": {
+      "id": 133,
+      "name": "eevee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-04T08:56:42.561Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T08:56:42.561Z",
+      "lastPulledAt": "2026-12-04T08:56:42.561Z"
     },
     "136": {
       "id": 136,
