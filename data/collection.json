@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 378,
-  "updatedAt": "2026-12-04T17:42:48.412Z",
+  "totalPulls": 379,
+  "updatedAt": "2026-12-05T00:14:20.009Z",
   "lastPull": {
-    "id": 776,
-    "name": "turtonator",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+    "id": 459,
+    "name": "snover",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/459.png",
     "types": [
-      "fire",
-      "dragon"
+      "grass",
+      "ice"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-12-04T17:42:48.412Z"
+    "totalStats": 334,
+    "grade": "N",
+    "pulledAt": "2026-12-05T00:14:20.009Z"
   },
   "pulls": [
+    {
+      "id": 459,
+      "name": "snover",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/459.png",
+      "types": [
+        "grass",
+        "ice"
+      ],
+      "totalStats": 334,
+      "grade": "N",
+      "pulledAt": "2026-12-05T00:14:20.009Z"
+    },
     {
       "id": 776,
       "name": "turtonator",
@@ -117,18 +129,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-11-29T20:24:28.798Z"
-    },
-    {
-      "id": 183,
-      "name": "marill",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/183.png",
-      "types": [
-        "water",
-        "fairy"
-      ],
-      "totalStats": 250,
-      "grade": "N",
-      "pulledAt": "2026-11-29T12:04:51.976Z"
     }
   ],
   "pokemon": {
@@ -2159,6 +2159,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-23T18:37:19.789Z",
       "lastPulledAt": "2026-10-23T18:37:19.789Z"
+    },
+    "459": {
+      "id": 459,
+      "name": "snover",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/459.png",
+      "types": [
+        "grass",
+        "ice"
+      ],
+      "totalStats": 334,
+      "grade": "N",
+      "pulledAt": "2026-12-05T00:14:20.009Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T00:14:20.009Z",
+      "lastPulledAt": "2026-12-05T00:14:20.009Z"
     },
     "466": {
       "id": 466,
