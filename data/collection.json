@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-05T07:55:21.118Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-05T16:45:15.213Z",
   "lastPull": {
-    "id": 525,
-    "name": "boldore",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/525.png",
+    "id": 106,
+    "name": "hitmonlee",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png",
     "types": [
-      "rock"
+      "fighting"
     ],
-    "totalStats": 390,
-    "grade": "N",
-    "pulledAt": "2026-12-05T07:55:21.118Z"
+    "totalStats": 455,
+    "grade": "R",
+    "pulledAt": "2026-12-05T16:45:15.213Z"
   },
   "pulls": [
+    {
+      "id": 106,
+      "name": "hitmonlee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-05T16:45:15.213Z"
+    },
     {
       "id": 525,
       "name": "boldore",
@@ -116,18 +127,6 @@
       "totalStats": 534,
       "grade": "SR",
       "pulledAt": "2026-11-30T11:28:16.191Z"
-    },
-    {
-      "id": 1012,
-      "name": "poltchageist",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1012.png",
-      "types": [
-        "grass",
-        "ghost"
-      ],
-      "totalStats": 308,
-      "grade": "N",
-      "pulledAt": "2026-11-30T02:05:17.061Z"
     }
   ],
   "pokemon": {
@@ -657,6 +656,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-07T23:43:19.343Z",
       "lastPulledAt": "2026-10-07T23:43:19.343Z"
+    },
+    "106": {
+      "id": 106,
+      "name": "hitmonlee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-05T16:45:15.213Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T16:45:15.213Z",
+      "lastPulledAt": "2026-12-05T16:45:15.213Z"
     },
     "113": {
       "id": 113,
