@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 383,
-  "updatedAt": "2026-12-06T03:39:34.797Z",
+  "totalPulls": 384,
+  "updatedAt": "2026-12-06T12:37:11.233Z",
   "lastPull": {
-    "id": 345,
-    "name": "lileep",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/345.png",
+    "id": 586,
+    "name": "sawsbuck",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png",
     "types": [
-      "rock",
+      "normal",
       "grass"
     ],
-    "totalStats": 355,
-    "grade": "N",
-    "pulledAt": "2026-12-06T03:39:34.797Z"
+    "totalStats": 475,
+    "grade": "R",
+    "pulledAt": "2026-12-06T12:37:11.233Z"
   },
   "pulls": [
+    {
+      "id": 586,
+      "name": "sawsbuck",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png",
+      "types": [
+        "normal",
+        "grass"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-06T12:37:11.233Z"
+    },
     {
       "id": 345,
       "name": "lileep",
@@ -116,17 +128,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-02T13:55:20.181Z"
-    },
-    {
-      "id": 943,
-      "name": "mabosstiff",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-01T16:12:59.525Z"
     }
   ],
   "pokemon": {
@@ -2759,6 +2760,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T01:58:06.997Z",
       "lastPulledAt": "2026-10-28T01:58:06.997Z"
+    },
+    "586": {
+      "id": 586,
+      "name": "sawsbuck",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png",
+      "types": [
+        "normal",
+        "grass"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-06T12:37:11.233Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T12:37:11.233Z",
+      "lastPulledAt": "2026-12-06T12:37:11.233Z"
     },
     "588": {
       "id": 588,
