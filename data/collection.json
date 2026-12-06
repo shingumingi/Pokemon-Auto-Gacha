@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 384,
-  "updatedAt": "2026-12-06T12:37:11.233Z",
+  "totalPulls": 385,
+  "updatedAt": "2026-12-06T20:54:11.300Z",
   "lastPull": {
-    "id": 586,
-    "name": "sawsbuck",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png",
+    "id": 740,
+    "name": "crabominable",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
     "types": [
-      "normal",
-      "grass"
+      "fighting",
+      "ice"
     ],
-    "totalStats": 475,
+    "totalStats": 478,
     "grade": "R",
-    "pulledAt": "2026-12-06T12:37:11.233Z"
+    "pulledAt": "2026-12-06T20:54:11.300Z"
   },
   "pulls": [
+    {
+      "id": 740,
+      "name": "crabominable",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+      "types": [
+        "fighting",
+        "ice"
+      ],
+      "totalStats": 478,
+      "grade": "R",
+      "pulledAt": "2026-12-06T20:54:11.300Z"
+    },
     {
       "id": 586,
       "name": "sawsbuck",
@@ -117,17 +129,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-03T16:13:35.259Z"
-    },
-    {
-      "id": 136,
-      "name": "flareon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-02T13:55:20.181Z"
     }
   ],
   "pokemon": {
@@ -3589,6 +3590,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T21:36:15.323Z",
       "lastPulledAt": "2026-09-19T21:36:15.323Z"
+    },
+    "740": {
+      "id": 740,
+      "name": "crabominable",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+      "types": [
+        "fighting",
+        "ice"
+      ],
+      "totalStats": 478,
+      "grade": "R",
+      "pulledAt": "2026-12-06T20:54:11.300Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T20:54:11.300Z",
+      "lastPulledAt": "2026-12-06T20:54:11.300Z"
     },
     "741": {
       "id": 741,
