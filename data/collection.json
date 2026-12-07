@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 385,
-  "updatedAt": "2026-12-06T20:54:11.300Z",
+  "totalPulls": 386,
+  "updatedAt": "2026-12-07T02:12:21.421Z",
   "lastPull": {
-    "id": 740,
-    "name": "crabominable",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+    "id": 301,
+    "name": "delcatty",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/301.png",
     "types": [
-      "fighting",
-      "ice"
+      "normal"
     ],
-    "totalStats": 478,
+    "totalStats": 400,
     "grade": "R",
-    "pulledAt": "2026-12-06T20:54:11.300Z"
+    "pulledAt": "2026-12-07T02:12:21.421Z"
   },
   "pulls": [
+    {
+      "id": 301,
+      "name": "delcatty",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/301.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 400,
+      "grade": "R",
+      "pulledAt": "2026-12-07T02:12:21.421Z"
+    },
     {
       "id": 740,
       "name": "crabominable",
@@ -118,17 +128,6 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-12-04T08:56:42.561Z"
-    },
-    {
-      "id": 775,
-      "name": "komala",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-03T16:13:35.259Z"
     }
   ],
   "pokemon": {
@@ -1539,6 +1538,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-28T08:13:56.133Z",
       "lastPulledAt": "2026-11-28T08:13:56.133Z"
+    },
+    "301": {
+      "id": 301,
+      "name": "delcatty",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/301.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 400,
+      "grade": "R",
+      "pulledAt": "2026-12-07T02:12:21.421Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T02:12:21.421Z",
+      "lastPulledAt": "2026-12-07T02:12:21.421Z"
     },
     "304": {
       "id": 304,
