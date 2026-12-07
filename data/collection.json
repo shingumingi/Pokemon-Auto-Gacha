@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 386,
-  "updatedAt": "2026-12-07T02:12:21.421Z",
+  "totalPulls": 387,
+  "updatedAt": "2026-12-07T11:39:58.390Z",
   "lastPull": {
-    "id": 301,
-    "name": "delcatty",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/301.png",
+    "id": 800,
+    "name": "necrozma",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/800.png",
     "types": [
-      "normal"
+      "psychic"
     ],
-    "totalStats": 400,
-    "grade": "R",
-    "pulledAt": "2026-12-07T02:12:21.421Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-07T11:39:58.390Z"
   },
   "pulls": [
+    {
+      "id": 800,
+      "name": "necrozma",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/800.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-07T11:39:58.390Z"
+    },
     {
       "id": 301,
       "name": "delcatty",
@@ -117,17 +128,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-04T17:42:48.412Z"
-    },
-    {
-      "id": 133,
-      "name": "eevee",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 325,
-      "grade": "N",
-      "pulledAt": "2026-12-04T08:56:42.561Z"
     }
   ],
   "pokemon": {
@@ -4011,6 +4011,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-28T00:24:59.907Z",
       "lastPulledAt": "2026-11-28T00:24:59.907Z"
+    },
+    "800": {
+      "id": 800,
+      "name": "necrozma",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/800.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-07T11:39:58.390Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T11:39:58.390Z",
+      "lastPulledAt": "2026-12-07T11:39:58.390Z"
     },
     "802": {
       "id": 802,
