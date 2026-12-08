@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 389,
-  "updatedAt": "2026-12-08T11:20:06.945Z",
+  "totalPulls": 390,
+  "updatedAt": "2026-12-08T22:28:50.128Z",
   "lastPull": {
-    "id": 247,
-    "name": "pupitar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png",
+    "id": 675,
+    "name": "pangoro",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png",
     "types": [
-      "rock",
-      "ground"
+      "fighting",
+      "dark"
     ],
-    "totalStats": 410,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-08T11:20:06.945Z"
+    "pulledAt": "2026-12-08T22:28:50.128Z"
   },
   "pulls": [
+    {
+      "id": 675,
+      "name": "pangoro",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png",
+      "types": [
+        "fighting",
+        "dark"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-08T22:28:50.128Z"
+    },
     {
       "id": 247,
       "name": "pupitar",
@@ -117,17 +129,6 @@
       "totalStats": 455,
       "grade": "R",
       "pulledAt": "2026-12-05T16:45:15.213Z"
-    },
-    {
-      "id": 525,
-      "name": "boldore",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/525.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 390,
-      "grade": "N",
-      "pulledAt": "2026-12-05T07:55:21.118Z"
     }
   ],
   "pokemon": {
@@ -3227,6 +3228,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-14T09:27:46.616Z",
       "lastPulledAt": "2026-10-14T09:27:46.616Z"
+    },
+    "675": {
+      "id": 675,
+      "name": "pangoro",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png",
+      "types": [
+        "fighting",
+        "dark"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-08T22:28:50.128Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T22:28:50.128Z",
+      "lastPulledAt": "2026-12-08T22:28:50.128Z"
     },
     "677": {
       "id": 677,
