@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 387,
-  "updatedAt": "2026-12-07T11:39:58.390Z",
+  "totalPulls": 388,
+  "updatedAt": "2026-12-08T00:46:53.120Z",
   "lastPull": {
-    "id": 800,
-    "name": "necrozma",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/800.png",
+    "id": 372,
+    "name": "shelgon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
     "types": [
-      "psychic"
+      "dragon"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-07T11:39:58.390Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-08T00:46:53.120Z"
   },
   "pulls": [
+    {
+      "id": 372,
+      "name": "shelgon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-08T00:46:53.120Z"
+    },
     {
       "id": 800,
       "name": "necrozma",
@@ -116,18 +127,6 @@
       "totalStats": 334,
       "grade": "N",
       "pulledAt": "2026-12-05T00:14:20.009Z"
-    },
-    {
-      "id": 776,
-      "name": "turtonator",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
-      "types": [
-        "fire",
-        "dragon"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-04T17:42:48.412Z"
     }
   ],
   "pokemon": {
@@ -1796,10 +1795,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-10-05T07:09:40.642Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-05T07:09:40.642Z",
-      "lastPulledAt": "2026-10-05T07:09:40.642Z"
+      "lastPulledAt": "2026-12-08T00:46:53.120Z"
     },
     "375": {
       "id": 375,
