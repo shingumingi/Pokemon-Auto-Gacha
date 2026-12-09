@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 391,
-  "updatedAt": "2026-12-09T07:00:33.326Z",
+  "totalPulls": 392,
+  "updatedAt": "2026-12-09T22:19:32.989Z",
   "lastPull": {
-    "id": 323,
-    "name": "camerupt",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/323.png",
+    "id": 942,
+    "name": "maschiff",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
     "types": [
-      "fire",
-      "ground"
+      "dark"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-09T07:00:33.326Z"
+    "totalStats": 340,
+    "grade": "N",
+    "pulledAt": "2026-12-09T22:19:32.989Z"
   },
   "pulls": [
+    {
+      "id": 942,
+      "name": "maschiff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-09T22:19:32.989Z"
+    },
     {
       "id": 323,
       "name": "camerupt",
@@ -119,17 +129,6 @@
       "totalStats": 355,
       "grade": "N",
       "pulledAt": "2026-12-06T03:39:34.797Z"
-    },
-    {
-      "id": 874,
-      "name": "stonjourner",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/874.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 470,
-      "grade": "R",
-      "pulledAt": "2026-12-05T22:51:54.900Z"
     }
   ],
   "pokemon": {
@@ -4823,6 +4822,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T00:45:32.941Z",
       "lastPulledAt": "2026-09-21T00:45:32.941Z"
+    },
+    "942": {
+      "id": 942,
+      "name": "maschiff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-09T22:19:32.989Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T22:19:32.989Z",
+      "lastPulledAt": "2026-12-09T22:19:32.989Z"
     },
     "943": {
       "id": 943,
