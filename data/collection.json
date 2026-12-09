@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 390,
-  "updatedAt": "2026-12-08T22:28:50.128Z",
+  "totalPulls": 391,
+  "updatedAt": "2026-12-09T07:00:33.326Z",
   "lastPull": {
-    "id": 675,
-    "name": "pangoro",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png",
+    "id": 323,
+    "name": "camerupt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/323.png",
     "types": [
-      "fighting",
-      "dark"
+      "fire",
+      "ground"
     ],
-    "totalStats": 495,
+    "totalStats": 460,
     "grade": "R",
-    "pulledAt": "2026-12-08T22:28:50.128Z"
+    "pulledAt": "2026-12-09T07:00:33.326Z"
   },
   "pulls": [
+    {
+      "id": 323,
+      "name": "camerupt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/323.png",
+      "types": [
+        "fire",
+        "ground"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-09T07:00:33.326Z"
+    },
     {
       "id": 675,
       "name": "pangoro",
@@ -118,17 +130,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-05T22:51:54.900Z"
-    },
-    {
-      "id": 106,
-      "name": "hitmonlee",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-05T16:45:15.213Z"
     }
   ],
   "pokemon": {
@@ -1632,6 +1633,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T01:34:24.389Z",
       "lastPulledAt": "2026-09-18T01:34:24.389Z"
+    },
+    "323": {
+      "id": 323,
+      "name": "camerupt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/323.png",
+      "types": [
+        "fire",
+        "ground"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-09T07:00:33.326Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T07:00:33.326Z",
+      "lastPulledAt": "2026-12-09T07:00:33.326Z"
     },
     "325": {
       "id": 325,
