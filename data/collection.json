@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 393,
-  "updatedAt": "2026-12-10T10:30:40.084Z",
+  "totalPulls": 394,
+  "updatedAt": "2026-12-11T03:48:07.880Z",
   "lastPull": {
-    "id": 411,
-    "name": "bastiodon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png",
+    "id": 962,
+    "name": "bombirdier",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
     "types": [
-      "rock",
-      "steel"
+      "flying",
+      "dark"
     ],
-    "totalStats": 495,
+    "totalStats": 485,
     "grade": "R",
-    "pulledAt": "2026-12-10T10:30:40.084Z"
+    "pulledAt": "2026-12-11T03:48:07.880Z"
   },
   "pulls": [
+    {
+      "id": 962,
+      "name": "bombirdier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
+      "types": [
+        "flying",
+        "dark"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-11T03:48:07.880Z"
+    },
     {
       "id": 411,
       "name": "bastiodon",
@@ -118,18 +130,6 @@
       "totalStats": 478,
       "grade": "R",
       "pulledAt": "2026-12-06T20:54:11.300Z"
-    },
-    {
-      "id": 586,
-      "name": "sawsbuck",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png",
-      "types": [
-        "normal",
-        "grass"
-      ],
-      "totalStats": 475,
-      "grade": "R",
-      "pulledAt": "2026-12-06T12:37:11.233Z"
     }
   ],
   "pokemon": {
@@ -4947,6 +4947,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-03T19:07:12.111Z",
       "lastPulledAt": "2026-10-03T19:07:12.111Z"
+    },
+    "962": {
+      "id": 962,
+      "name": "bombirdier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
+      "types": [
+        "flying",
+        "dark"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-11T03:48:07.880Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T03:48:07.880Z",
+      "lastPulledAt": "2026-12-11T03:48:07.880Z"
     },
     "965": {
       "id": 965,
