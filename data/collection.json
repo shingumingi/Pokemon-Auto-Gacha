@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 397,
-  "updatedAt": "2026-12-13T02:15:38.144Z",
+  "totalPulls": 398,
+  "updatedAt": "2026-12-13T16:05:57.806Z",
   "lastPull": {
-    "id": 534,
-    "name": "conkeldurr",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png",
+    "id": 688,
+    "name": "binacle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png",
     "types": [
-      "fighting"
+      "rock",
+      "water"
     ],
-    "totalStats": 505,
-    "grade": "SR",
-    "pulledAt": "2026-12-13T02:15:38.144Z"
+    "totalStats": 306,
+    "grade": "N",
+    "pulledAt": "2026-12-13T16:05:57.806Z"
   },
   "pulls": [
+    {
+      "id": 688,
+      "name": "binacle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "totalStats": 306,
+      "grade": "N",
+      "pulledAt": "2026-12-13T16:05:57.806Z"
+    },
     {
       "id": 534,
       "name": "conkeldurr",
@@ -117,17 +130,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-08T11:20:06.945Z"
-    },
-    {
-      "id": 372,
-      "name": "shelgon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-08T00:46:53.120Z"
     }
   ],
   "pokemon": {
@@ -3336,6 +3338,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-23T09:45:48.878Z",
       "lastPulledAt": "2026-10-23T09:45:48.878Z"
+    },
+    "688": {
+      "id": 688,
+      "name": "binacle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "totalStats": 306,
+      "grade": "N",
+      "pulledAt": "2026-12-13T16:05:57.806Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T16:05:57.806Z",
+      "lastPulledAt": "2026-12-13T16:05:57.806Z"
     },
     "690": {
       "id": 690,
