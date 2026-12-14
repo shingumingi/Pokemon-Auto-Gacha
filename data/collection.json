@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 398,
-  "updatedAt": "2026-12-13T16:05:57.806Z",
+  "totalPulls": 399,
+  "updatedAt": "2026-12-14T06:21:51.067Z",
   "lastPull": {
-    "id": 688,
-    "name": "binacle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png",
+    "id": 84,
+    "name": "doduo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png",
     "types": [
-      "rock",
-      "water"
+      "normal",
+      "flying"
     ],
-    "totalStats": 306,
+    "totalStats": 310,
     "grade": "N",
-    "pulledAt": "2026-12-13T16:05:57.806Z"
+    "pulledAt": "2026-12-14T06:21:51.067Z"
   },
   "pulls": [
+    {
+      "id": 84,
+      "name": "doduo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-14T06:21:51.067Z"
+    },
     {
       "id": 688,
       "name": "binacle",
@@ -118,18 +130,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-08T22:28:50.128Z"
-    },
-    {
-      "id": 247,
-      "name": "pupitar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png",
-      "types": [
-        "rock",
-        "ground"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-08T11:20:06.945Z"
     }
   ],
   "pokemon": {
@@ -545,10 +545,10 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-10-14T04:02:12.115Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-14T04:02:12.115Z",
-      "lastPulledAt": "2026-10-14T04:02:12.115Z"
+      "lastPulledAt": "2026-12-14T06:21:51.067Z"
     },
     "92": {
       "id": 92,
