@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 399,
-  "updatedAt": "2026-12-14T06:21:51.067Z",
+  "totalPulls": 400,
+  "updatedAt": "2026-12-15T02:23:13.450Z",
   "lastPull": {
-    "id": 84,
-    "name": "doduo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png",
+    "id": 382,
+    "name": "kyogre",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/382.png",
     "types": [
-      "normal",
-      "flying"
+      "water"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-12-14T06:21:51.067Z"
+    "totalStats": 670,
+    "grade": "SSR",
+    "pulledAt": "2026-12-15T02:23:13.450Z"
   },
   "pulls": [
+    {
+      "id": 382,
+      "name": "kyogre",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/382.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 670,
+      "grade": "SSR",
+      "pulledAt": "2026-12-15T02:23:13.450Z"
+    },
     {
       "id": 84,
       "name": "doduo",
@@ -118,18 +128,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-09T07:00:33.326Z"
-    },
-    {
-      "id": 675,
-      "name": "pangoro",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png",
-      "types": [
-        "fighting",
-        "dark"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-08T22:28:50.128Z"
     }
   ],
   "pokemon": {
@@ -1876,10 +1874,10 @@
       "totalStats": 670,
       "grade": "SSR",
       "pulledAt": "2026-09-26T10:18:24.149Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T10:18:24.149Z",
-      "lastPulledAt": "2026-09-26T10:18:24.149Z"
+      "lastPulledAt": "2026-12-15T02:23:13.450Z"
     },
     "383": {
       "id": 383,
