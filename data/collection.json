@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 402,
-  "updatedAt": "2026-12-16T09:41:53.471Z",
+  "totalPulls": 403,
+  "updatedAt": "2026-12-16T19:39:51.825Z",
   "lastPull": {
-    "id": 825,
-    "name": "dottler",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/825.png",
+    "id": 838,
+    "name": "carkol",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png",
     "types": [
-      "bug",
-      "psychic"
+      "rock",
+      "fire"
     ],
-    "totalStats": 335,
-    "grade": "N",
-    "pulledAt": "2026-12-16T09:41:53.471Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-16T19:39:51.825Z"
   },
   "pulls": [
+    {
+      "id": 838,
+      "name": "carkol",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png",
+      "types": [
+        "rock",
+        "fire"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-16T19:39:51.825Z"
+    },
     {
       "id": 825,
       "name": "dottler",
@@ -118,18 +130,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-11T03:48:07.880Z"
-    },
-    {
-      "id": 411,
-      "name": "bastiodon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png",
-      "types": [
-        "rock",
-        "steel"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-10T10:30:40.084Z"
     }
   ],
   "pokemon": {
@@ -4320,10 +4320,10 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-10-09T09:11:57.879Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T09:11:57.879Z",
-      "lastPulledAt": "2026-10-09T20:59:01.926Z"
+      "lastPulledAt": "2026-12-16T19:39:51.825Z"
     },
     "844": {
       "id": 844,
