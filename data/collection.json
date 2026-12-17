@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 403,
-  "updatedAt": "2026-12-16T19:39:51.825Z",
+  "totalPulls": 404,
+  "updatedAt": "2026-12-17T01:03:34.917Z",
   "lastPull": {
-    "id": 838,
-    "name": "carkol",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png",
+    "id": 178,
+    "name": "xatu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
     "types": [
-      "rock",
-      "fire"
+      "psychic",
+      "flying"
     ],
-    "totalStats": 410,
+    "totalStats": 470,
     "grade": "R",
-    "pulledAt": "2026-12-16T19:39:51.825Z"
+    "pulledAt": "2026-12-17T01:03:34.917Z"
   },
   "pulls": [
+    {
+      "id": 178,
+      "name": "xatu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-17T01:03:34.917Z"
+    },
     {
       "id": 838,
       "name": "carkol",
@@ -118,18 +130,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-11T20:12:09.930Z"
-    },
-    {
-      "id": 962,
-      "name": "bombirdier",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
-      "types": [
-        "flying",
-        "dark"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-11T03:48:07.880Z"
     }
   ],
   "pokemon": {
@@ -984,6 +984,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-19T06:37:39.165Z",
       "lastPulledAt": "2026-10-19T06:37:39.165Z"
+    },
+    "178": {
+      "id": 178,
+      "name": "xatu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-17T01:03:34.917Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T01:03:34.917Z",
+      "lastPulledAt": "2026-12-17T01:03:34.917Z"
     },
     "179": {
       "id": 179,
