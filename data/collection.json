@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 407,
-  "updatedAt": "2026-12-17T19:06:49.628Z",
+  "totalPulls": 408,
+  "updatedAt": "2026-12-17T22:45:29.409Z",
   "lastPull": {
-    "id": 336,
-    "name": "seviper",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
+    "id": 4,
+    "name": "charmander",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
     "types": [
-      "poison"
+      "fire"
     ],
-    "totalStats": 458,
-    "grade": "R",
-    "pulledAt": "2026-12-17T19:06:49.628Z"
+    "totalStats": 309,
+    "grade": "N",
+    "pulledAt": "2026-12-17T22:45:29.409Z"
   },
   "pulls": [
+    {
+      "id": 4,
+      "name": "charmander",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2026-12-17T22:45:29.409Z"
+    },
     {
       "id": 336,
       "name": "seviper",
@@ -119,21 +130,24 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-14T06:21:51.067Z"
-    },
-    {
-      "id": 688,
-      "name": "binacle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png",
-      "types": [
-        "rock",
-        "water"
-      ],
-      "totalStats": 306,
-      "grade": "N",
-      "pulledAt": "2026-12-13T16:05:57.806Z"
     }
   ],
   "pokemon": {
+    "4": {
+      "id": 4,
+      "name": "charmander",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2026-12-17T22:45:29.409Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T22:45:29.409Z",
+      "lastPulledAt": "2026-12-17T22:45:29.409Z"
+    },
     "5": {
       "id": 5,
       "name": "charmeleon",
