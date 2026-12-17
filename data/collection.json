@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 405,
-  "updatedAt": "2026-12-17T07:09:50.312Z",
+  "totalPulls": 406,
+  "updatedAt": "2026-12-17T14:18:23.070Z",
   "lastPull": {
-    "id": 332,
-    "name": "cacturne",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/332.png",
+    "id": 256,
+    "name": "combusken",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
     "types": [
-      "grass",
-      "dark"
+      "fire",
+      "fighting"
     ],
-    "totalStats": 475,
+    "totalStats": 405,
     "grade": "R",
-    "pulledAt": "2026-12-17T07:09:50.312Z"
+    "pulledAt": "2026-12-17T14:18:23.070Z"
   },
   "pulls": [
+    {
+      "id": 256,
+      "name": "combusken",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-17T14:18:23.070Z"
+    },
     {
       "id": 332,
       "name": "cacturne",
@@ -120,17 +132,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-13T02:15:38.144Z"
-    },
-    {
-      "id": 133,
-      "name": "eevee",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 325,
-      "grade": "N",
-      "pulledAt": "2026-12-12T10:33:57.645Z"
     }
   ],
   "pokemon": {
@@ -1401,6 +1402,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-13T17:39:18.692Z",
       "lastPulledAt": "2026-11-13T17:39:18.692Z"
+    },
+    "256": {
+      "id": 256,
+      "name": "combusken",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-17T14:18:23.070Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T14:18:23.070Z",
+      "lastPulledAt": "2026-12-17T14:18:23.070Z"
     },
     "260": {
       "id": 260,
