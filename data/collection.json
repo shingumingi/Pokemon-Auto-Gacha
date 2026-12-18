@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 408,
-  "updatedAt": "2026-12-17T22:45:29.409Z",
+  "totalPulls": 409,
+  "updatedAt": "2026-12-18T01:48:27.453Z",
   "lastPull": {
-    "id": 4,
-    "name": "charmander",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+    "id": 842,
+    "name": "appletun",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/842.png",
     "types": [
-      "fire"
+      "grass",
+      "dragon"
     ],
-    "totalStats": 309,
-    "grade": "N",
-    "pulledAt": "2026-12-17T22:45:29.409Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-18T01:48:27.453Z"
   },
   "pulls": [
+    {
+      "id": 842,
+      "name": "appletun",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/842.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-18T01:48:27.453Z"
+    },
     {
       "id": 4,
       "name": "charmander",
@@ -118,18 +131,6 @@
       "totalStats": 670,
       "grade": "SSR",
       "pulledAt": "2026-12-15T02:23:13.450Z"
-    },
-    {
-      "id": 84,
-      "name": "doduo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-14T06:21:51.067Z"
     }
   ],
   "pokemon": {
@@ -4402,6 +4403,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T09:11:57.879Z",
       "lastPulledAt": "2026-12-16T19:39:51.825Z"
+    },
+    "842": {
+      "id": 842,
+      "name": "appletun",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/842.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-18T01:48:27.453Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T01:48:27.453Z",
+      "lastPulledAt": "2026-12-18T01:48:27.453Z"
     },
     "844": {
       "id": 844,
