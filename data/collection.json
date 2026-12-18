@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 411,
-  "updatedAt": "2026-12-18T14:11:46.827Z",
+  "totalPulls": 412,
+  "updatedAt": "2026-12-18T18:58:12.541Z",
   "lastPull": {
-    "id": 336,
-    "name": "seviper",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
+    "id": 423,
+    "name": "gastrodon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png",
     "types": [
-      "poison"
+      "water",
+      "ground"
     ],
-    "totalStats": 458,
+    "totalStats": 475,
     "grade": "R",
-    "pulledAt": "2026-12-18T14:11:46.827Z"
+    "pulledAt": "2026-12-18T18:58:12.541Z"
   },
   "pulls": [
+    {
+      "id": 423,
+      "name": "gastrodon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-18T18:58:12.541Z"
+    },
     {
       "id": 336,
       "name": "seviper",
@@ -117,18 +130,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-16T19:39:51.825Z"
-    },
-    {
-      "id": 825,
-      "name": "dottler",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/825.png",
-      "types": [
-        "bug",
-        "psychic"
-      ],
-      "totalStats": 335,
-      "grade": "N",
-      "pulledAt": "2026-12-16T09:41:53.471Z"
     }
   ],
   "pokemon": {
@@ -2124,10 +2125,10 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-09-25T00:40:28.872Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T00:40:28.872Z",
-      "lastPulledAt": "2026-09-25T00:40:28.872Z"
+      "lastPulledAt": "2026-12-18T18:58:12.541Z"
     },
     "428": {
       "id": 428,
