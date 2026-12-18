@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 410,
-  "updatedAt": "2026-12-18T07:20:48.789Z",
+  "totalPulls": 411,
+  "updatedAt": "2026-12-18T14:11:46.827Z",
   "lastPull": {
-    "id": 813,
-    "name": "scorbunny",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png",
+    "id": 336,
+    "name": "seviper",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
     "types": [
-      "fire"
+      "poison"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-12-18T07:20:48.789Z"
+    "totalStats": 458,
+    "grade": "R",
+    "pulledAt": "2026-12-18T14:11:46.827Z"
   },
   "pulls": [
+    {
+      "id": 336,
+      "name": "seviper",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 458,
+      "grade": "R",
+      "pulledAt": "2026-12-18T14:11:46.827Z"
+    },
     {
       "id": 813,
       "name": "scorbunny",
@@ -118,18 +129,6 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-12-16T09:41:53.471Z"
-    },
-    {
-      "id": 661,
-      "name": "fletchling",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/661.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 278,
-      "grade": "N",
-      "pulledAt": "2026-12-15T21:56:45.150Z"
     }
   ],
   "pokemon": {
@@ -1753,10 +1752,10 @@
       "totalStats": 458,
       "grade": "R",
       "pulledAt": "2026-12-17T19:06:49.628Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-17T19:06:49.628Z",
-      "lastPulledAt": "2026-12-17T19:06:49.628Z"
+      "lastPulledAt": "2026-12-18T14:11:46.827Z"
     },
     "342": {
       "id": 342,
