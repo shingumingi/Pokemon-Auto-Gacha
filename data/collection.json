@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 412,
-  "updatedAt": "2026-12-18T18:58:12.541Z",
+  "totalPulls": 413,
+  "updatedAt": "2026-12-18T22:39:38.279Z",
   "lastPull": {
-    "id": 423,
-    "name": "gastrodon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png",
+    "id": 658,
+    "name": "greninja",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
     "types": [
       "water",
-      "ground"
+      "dark"
     ],
-    "totalStats": 475,
-    "grade": "R",
-    "pulledAt": "2026-12-18T18:58:12.541Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-18T22:39:38.279Z"
   },
   "pulls": [
+    {
+      "id": 658,
+      "name": "greninja",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T22:39:38.279Z"
+    },
     {
       "id": 423,
       "name": "gastrodon",
@@ -118,18 +130,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-17T01:03:34.917Z"
-    },
-    {
-      "id": 838,
-      "name": "carkol",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png",
-      "types": [
-        "rock",
-        "fire"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-16T19:39:51.825Z"
     }
   ],
   "pokemon": {
@@ -3307,6 +3307,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-23T04:05:34.278Z",
       "lastPulledAt": "2026-11-23T04:05:34.278Z"
+    },
+    "658": {
+      "id": 658,
+      "name": "greninja",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T22:39:38.279Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T22:39:38.279Z",
+      "lastPulledAt": "2026-12-18T22:39:38.279Z"
     },
     "661": {
       "id": 661,
