@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 415,
-  "updatedAt": "2026-12-19T07:00:31.847Z",
+  "totalPulls": 416,
+  "updatedAt": "2026-12-19T13:07:40.767Z",
   "lastPull": {
-    "id": 107,
-    "name": "hitmonchan",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
+    "id": 908,
+    "name": "meowscarada",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png",
     "types": [
-      "fighting"
+      "grass",
+      "dark"
     ],
-    "totalStats": 455,
-    "grade": "R",
-    "pulledAt": "2026-12-19T07:00:31.847Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T13:07:40.767Z"
   },
   "pulls": [
+    {
+      "id": 908,
+      "name": "meowscarada",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png",
+      "types": [
+        "grass",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T13:07:40.767Z"
+    },
     {
       "id": 107,
       "name": "hitmonchan",
@@ -115,18 +128,6 @@
       "totalStats": 458,
       "grade": "R",
       "pulledAt": "2026-12-17T19:06:49.628Z"
-    },
-    {
-      "id": 256,
-      "name": "combusken",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
-      "types": [
-        "fire",
-        "fighting"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-17T14:18:23.070Z"
     }
   ],
   "pokemon": {
@@ -4869,6 +4870,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T23:20:19.952Z",
       "lastPulledAt": "2026-09-18T23:20:19.952Z"
+    },
+    "908": {
+      "id": 908,
+      "name": "meowscarada",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png",
+      "types": [
+        "grass",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T13:07:40.767Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T13:07:40.767Z",
+      "lastPulledAt": "2026-12-19T13:07:40.767Z"
     },
     "914": {
       "id": 914,
