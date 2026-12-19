@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 418,
-  "updatedAt": "2026-12-19T20:29:28.330Z",
+  "totalPulls": 419,
+  "updatedAt": "2026-12-19T23:20:38.768Z",
   "lastPull": {
-    "id": 881,
-    "name": "arctozolt",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png",
+    "id": 226,
+    "name": "mantine",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/226.png",
     "types": [
-      "electric",
-      "ice"
+      "water",
+      "flying"
     ],
-    "totalStats": 505,
-    "grade": "SR",
-    "pulledAt": "2026-12-19T20:29:28.330Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-19T23:20:38.768Z"
   },
   "pulls": [
+    {
+      "id": 226,
+      "name": "mantine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/226.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-19T23:20:38.768Z"
+    },
     {
       "id": 881,
       "name": "arctozolt",
@@ -117,18 +129,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-18T07:20:48.789Z"
-    },
-    {
-      "id": 842,
-      "name": "appletun",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/842.png",
-      "types": [
-        "grass",
-        "dragon"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-18T01:48:27.453Z"
     }
   ],
   "pokemon": {
@@ -1260,6 +1260,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T21:53:18.119Z",
       "lastPulledAt": "2026-09-28T21:53:18.119Z"
+    },
+    "226": {
+      "id": 226,
+      "name": "mantine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/226.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-19T23:20:38.768Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T23:20:38.768Z",
+      "lastPulledAt": "2026-12-19T23:20:38.768Z"
     },
     "228": {
       "id": 228,
