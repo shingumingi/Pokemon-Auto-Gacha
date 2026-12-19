@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 417,
-  "updatedAt": "2026-12-19T17:35:14.042Z",
+  "totalPulls": 418,
+  "updatedAt": "2026-12-19T20:29:28.330Z",
   "lastPull": {
-    "id": 508,
-    "name": "stoutland",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png",
+    "id": 881,
+    "name": "arctozolt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png",
     "types": [
-      "normal"
+      "electric",
+      "ice"
     ],
-    "totalStats": 500,
+    "totalStats": 505,
     "grade": "SR",
-    "pulledAt": "2026-12-19T17:35:14.042Z"
+    "pulledAt": "2026-12-19T20:29:28.330Z"
   },
   "pulls": [
+    {
+      "id": 881,
+      "name": "arctozolt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png",
+      "types": [
+        "electric",
+        "ice"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T20:29:28.330Z"
+    },
     {
       "id": 508,
       "name": "stoutland",
@@ -116,17 +129,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-18T01:48:27.453Z"
-    },
-    {
-      "id": 4,
-      "name": "charmander",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 309,
-      "grade": "N",
-      "pulledAt": "2026-12-17T22:45:29.409Z"
     }
   ],
   "pokemon": {
@@ -4741,6 +4743,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T18:25:03.712Z",
       "lastPulledAt": "2026-10-17T18:25:03.712Z"
+    },
+    "881": {
+      "id": 881,
+      "name": "arctozolt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png",
+      "types": [
+        "electric",
+        "ice"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T20:29:28.330Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T20:29:28.330Z",
+      "lastPulledAt": "2026-12-19T20:29:28.330Z"
     },
     "883": {
       "id": 883,
