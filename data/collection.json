@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 422,
-  "updatedAt": "2026-12-20T14:05:01.968Z",
+  "totalPulls": 423,
+  "updatedAt": "2026-12-20T18:15:23.923Z",
   "lastPull": {
-    "id": 928,
-    "name": "smoliv",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
+    "id": 715,
+    "name": "noivern",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/715.png",
     "types": [
-      "grass",
-      "normal"
+      "flying",
+      "dragon"
     ],
-    "totalStats": 260,
-    "grade": "N",
-    "pulledAt": "2026-12-20T14:05:01.968Z"
+    "totalStats": 535,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T18:15:23.923Z"
   },
   "pulls": [
+    {
+      "id": 715,
+      "name": "noivern",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/715.png",
+      "types": [
+        "flying",
+        "dragon"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T18:15:23.923Z"
+    },
     {
       "id": 928,
       "name": "smoliv",
@@ -118,18 +130,6 @@
       "totalStats": 520,
       "grade": "SR",
       "pulledAt": "2026-12-19T01:41:05.236Z"
-    },
-    {
-      "id": 658,
-      "name": "greninja",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
-      "types": [
-        "water",
-        "dark"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T22:39:38.279Z"
     }
   ],
   "pokemon": {
@@ -3746,6 +3746,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-03T01:13:25.900Z",
       "lastPulledAt": "2026-10-03T01:13:25.900Z"
+    },
+    "715": {
+      "id": 715,
+      "name": "noivern",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/715.png",
+      "types": [
+        "flying",
+        "dragon"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T18:15:23.923Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T18:15:23.923Z",
+      "lastPulledAt": "2026-12-20T18:15:23.923Z"
     },
     "717": {
       "id": 717,
