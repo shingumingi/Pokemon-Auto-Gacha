@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 420,
-  "updatedAt": "2026-12-20T02:05:07.569Z",
+  "totalPulls": 421,
+  "updatedAt": "2026-12-20T07:57:06.088Z",
   "lastPull": {
-    "id": 176,
-    "name": "togetic",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+    "id": 197,
+    "name": "umbreon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
     "types": [
-      "fairy",
-      "flying"
+      "dark"
     ],
-    "totalStats": 405,
-    "grade": "R",
-    "pulledAt": "2026-12-20T02:05:07.569Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T07:57:06.088Z"
   },
   "pulls": [
+    {
+      "id": 197,
+      "name": "umbreon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T07:57:06.088Z"
+    },
     {
       "id": 176,
       "name": "togetic",
@@ -119,17 +129,6 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-12-18T18:58:12.541Z"
-    },
-    {
-      "id": 336,
-      "name": "seviper",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 458,
-      "grade": "R",
-      "pulledAt": "2026-12-18T14:11:46.827Z"
     }
   ],
   "pokemon": {
@@ -1138,6 +1137,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T23:23:37.370Z",
       "lastPulledAt": "2026-11-21T23:23:37.370Z"
+    },
+    "197": {
+      "id": 197,
+      "name": "umbreon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T07:57:06.088Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T07:57:06.088Z",
+      "lastPulledAt": "2026-12-20T07:57:06.088Z"
     },
     "200": {
       "id": 200,
