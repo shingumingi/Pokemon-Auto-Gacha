@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 425,
-  "updatedAt": "2026-12-21T00:45:02.089Z",
+  "totalPulls": 426,
+  "updatedAt": "2026-12-21T06:26:23.715Z",
   "lastPull": {
-    "id": 210,
-    "name": "granbull",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png",
+    "id": 775,
+    "name": "komala",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png",
     "types": [
-      "fairy"
+      "normal"
     ],
-    "totalStats": 450,
+    "totalStats": 480,
     "grade": "R",
-    "pulledAt": "2026-12-21T00:45:02.089Z"
+    "pulledAt": "2026-12-21T06:26:23.715Z"
   },
   "pulls": [
+    {
+      "id": 775,
+      "name": "komala",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-21T06:26:23.715Z"
+    },
     {
       "id": 210,
       "name": "granbull",
@@ -118,18 +129,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-19T17:35:14.042Z"
-    },
-    {
-      "id": 908,
-      "name": "meowscarada",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png",
-      "types": [
-        "grass",
-        "dark"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T13:07:40.767Z"
     }
   ],
   "pokemon": {
@@ -4196,10 +4195,10 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-11-22T03:19:52.724Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-22T03:19:52.724Z",
-      "lastPulledAt": "2026-12-03T16:13:35.259Z"
+      "lastPulledAt": "2026-12-21T06:26:23.715Z"
     },
     "776": {
       "id": 776,
