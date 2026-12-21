@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 424,
-  "updatedAt": "2026-12-20T21:41:35.685Z",
+  "totalPulls": 425,
+  "updatedAt": "2026-12-21T00:45:02.089Z",
   "lastPull": {
-    "id": 688,
-    "name": "binacle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png",
+    "id": 210,
+    "name": "granbull",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png",
     "types": [
-      "rock",
-      "water"
+      "fairy"
     ],
-    "totalStats": 306,
-    "grade": "N",
-    "pulledAt": "2026-12-20T21:41:35.685Z"
+    "totalStats": 450,
+    "grade": "R",
+    "pulledAt": "2026-12-21T00:45:02.089Z"
   },
   "pulls": [
+    {
+      "id": 210,
+      "name": "granbull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2026-12-21T00:45:02.089Z"
+    },
     {
       "id": 688,
       "name": "binacle",
@@ -120,17 +130,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-19T13:07:40.767Z"
-    },
-    {
-      "id": 107,
-      "name": "hitmonchan",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-19T07:00:31.847Z"
     }
   ],
   "pokemon": {
@@ -1230,6 +1229,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-30T07:44:23.069Z",
       "lastPulledAt": "2026-10-30T07:44:23.069Z"
+    },
+    "210": {
+      "id": 210,
+      "name": "granbull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2026-12-21T00:45:02.089Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T00:45:02.089Z",
+      "lastPulledAt": "2026-12-21T00:45:02.089Z"
     },
     "214": {
       "id": 214,
