@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 427,
-  "updatedAt": "2026-12-21T15:55:51.195Z",
+  "totalPulls": 428,
+  "updatedAt": "2026-12-21T22:49:06.916Z",
   "lastPull": {
-    "id": 688,
-    "name": "binacle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png",
+    "id": 256,
+    "name": "combusken",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
     "types": [
-      "rock",
-      "water"
+      "fire",
+      "fighting"
     ],
-    "totalStats": 306,
-    "grade": "N",
-    "pulledAt": "2026-12-21T15:55:51.195Z"
+    "totalStats": 405,
+    "grade": "R",
+    "pulledAt": "2026-12-21T22:49:06.916Z"
   },
   "pulls": [
+    {
+      "id": 256,
+      "name": "combusken",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-21T22:49:06.916Z"
+    },
     {
       "id": 688,
       "name": "binacle",
@@ -119,18 +131,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-19T23:20:38.768Z"
-    },
-    {
-      "id": 881,
-      "name": "arctozolt",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png",
-      "types": [
-        "electric",
-        "ice"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T20:29:28.330Z"
     }
   ],
   "pokemon": {
@@ -1505,10 +1505,10 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-17T14:18:23.070Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-17T14:18:23.070Z",
-      "lastPulledAt": "2026-12-17T14:18:23.070Z"
+      "lastPulledAt": "2026-12-21T22:49:06.916Z"
     },
     "260": {
       "id": 260,
