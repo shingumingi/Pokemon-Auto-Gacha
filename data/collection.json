@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 428,
-  "updatedAt": "2026-12-21T22:49:06.916Z",
+  "totalPulls": 429,
+  "updatedAt": "2026-12-22T03:34:28.341Z",
   "lastPull": {
-    "id": 256,
-    "name": "combusken",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
+    "id": 870,
+    "name": "falinks",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png",
     "types": [
-      "fire",
       "fighting"
     ],
-    "totalStats": 405,
+    "totalStats": 470,
     "grade": "R",
-    "pulledAt": "2026-12-21T22:49:06.916Z"
+    "pulledAt": "2026-12-22T03:34:28.341Z"
   },
   "pulls": [
+    {
+      "id": 870,
+      "name": "falinks",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-22T03:34:28.341Z"
+    },
     {
       "id": 256,
       "name": "combusken",
@@ -119,18 +129,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-20T02:05:07.569Z"
-    },
-    {
-      "id": 226,
-      "name": "mantine",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/226.png",
-      "types": [
-        "water",
-        "flying"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-19T23:20:38.768Z"
     }
   ],
   "pokemon": {
@@ -4740,10 +4738,10 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-10-10T12:49:16.759Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T12:49:16.759Z",
-      "lastPulledAt": "2026-10-10T12:49:16.759Z"
+      "lastPulledAt": "2026-12-22T03:34:28.341Z"
     },
     "872": {
       "id": 872,
