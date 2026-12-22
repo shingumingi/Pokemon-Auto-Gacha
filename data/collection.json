@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 430,
-  "updatedAt": "2026-12-22T10:43:32.751Z",
+  "totalPulls": 431,
+  "updatedAt": "2026-12-22T17:42:54.920Z",
   "lastPull": {
-    "id": 515,
-    "name": "panpour",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/515.png",
+    "id": 477,
+    "name": "dusknoir",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png",
     "types": [
-      "water"
+      "ghost"
     ],
-    "totalStats": 316,
-    "grade": "N",
-    "pulledAt": "2026-12-22T10:43:32.751Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-22T17:42:54.920Z"
   },
   "pulls": [
+    {
+      "id": 477,
+      "name": "dusknoir",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T17:42:54.920Z"
+    },
     {
       "id": 515,
       "name": "panpour",
@@ -117,17 +128,6 @@
       "totalStats": 260,
       "grade": "N",
       "pulledAt": "2026-12-20T14:05:01.968Z"
-    },
-    {
-      "id": 197,
-      "name": "umbreon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T07:57:06.088Z"
     }
   ],
   "pokemon": {
@@ -2497,10 +2497,10 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-09-30T08:24:39.590Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T08:24:39.590Z",
-      "lastPulledAt": "2026-09-30T08:24:39.590Z"
+      "lastPulledAt": "2026-12-22T17:42:54.920Z"
     },
     "483": {
       "id": 483,
