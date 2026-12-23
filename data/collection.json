@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 432,
-  "updatedAt": "2026-12-22T22:29:47.053Z",
+  "totalPulls": 433,
+  "updatedAt": "2026-12-23T02:48:10.116Z",
   "lastPull": {
-    "id": 36,
-    "name": "clefable",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
+    "id": 916,
+    "name": "oinkologne-male",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/916.png",
     "types": [
-      "fairy"
+      "normal"
     ],
-    "totalStats": 483,
+    "totalStats": 489,
     "grade": "R",
-    "pulledAt": "2026-12-22T22:29:47.053Z"
+    "pulledAt": "2026-12-23T02:48:10.116Z"
   },
   "pulls": [
+    {
+      "id": 916,
+      "name": "oinkologne-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/916.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 489,
+      "grade": "R",
+      "pulledAt": "2026-12-23T02:48:10.116Z"
+    },
     {
       "id": 36,
       "name": "clefable",
@@ -115,18 +126,6 @@
       "totalStats": 306,
       "grade": "N",
       "pulledAt": "2026-12-20T21:41:35.685Z"
-    },
-    {
-      "id": 715,
-      "name": "noivern",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/715.png",
-      "types": [
-        "flying",
-        "dragon"
-      ],
-      "totalStats": 535,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T18:15:23.923Z"
     }
   ],
   "pokemon": {
@@ -5025,6 +5024,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-01T22:27:34.638Z",
       "lastPulledAt": "2026-11-01T22:27:34.638Z"
+    },
+    "916": {
+      "id": 916,
+      "name": "oinkologne-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/916.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 489,
+      "grade": "R",
+      "pulledAt": "2026-12-23T02:48:10.116Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T02:48:10.116Z",
+      "lastPulledAt": "2026-12-23T02:48:10.116Z"
     },
     "919": {
       "id": 919,
