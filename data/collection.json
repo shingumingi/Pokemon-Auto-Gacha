@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 434,
-  "updatedAt": "2026-12-23T09:12:04.742Z",
+  "totalPulls": 435,
+  "updatedAt": "2026-12-23T16:40:53.553Z",
   "lastPull": {
-    "id": 946,
-    "name": "bramblin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png",
+    "id": 230,
+    "name": "kingdra",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/230.png",
     "types": [
-      "grass",
-      "ghost"
+      "water",
+      "dragon"
     ],
-    "totalStats": 275,
-    "grade": "N",
-    "pulledAt": "2026-12-23T09:12:04.742Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-12-23T16:40:53.553Z"
   },
   "pulls": [
+    {
+      "id": 230,
+      "name": "kingdra",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/230.png",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T16:40:53.553Z"
+    },
     {
       "id": 946,
       "name": "bramblin",
@@ -116,17 +128,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-21T06:26:23.715Z"
-    },
-    {
-      "id": 210,
-      "name": "granbull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 450,
-      "grade": "R",
-      "pulledAt": "2026-12-21T00:45:02.089Z"
     }
   ],
   "pokemon": {
@@ -1352,6 +1353,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T06:16:50.024Z",
       "lastPulledAt": "2026-10-04T06:16:50.024Z"
+    },
+    "230": {
+      "id": 230,
+      "name": "kingdra",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/230.png",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T16:40:53.553Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T16:40:53.553Z",
+      "lastPulledAt": "2026-12-23T16:40:53.553Z"
     },
     "234": {
       "id": 234,
