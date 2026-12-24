@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 437,
-  "updatedAt": "2026-12-24T01:52:06.203Z",
+  "totalPulls": 438,
+  "updatedAt": "2026-12-24T08:09:02.173Z",
   "lastPull": {
-    "id": 673,
-    "name": "gogoat",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
+    "id": 877,
+    "name": "morpeko-full-belly",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png",
     "types": [
-      "grass"
+      "electric",
+      "dark"
     ],
-    "totalStats": 531,
-    "grade": "SR",
-    "pulledAt": "2026-12-24T01:52:06.203Z"
+    "totalStats": 436,
+    "grade": "R",
+    "pulledAt": "2026-12-24T08:09:02.173Z"
   },
   "pulls": [
+    {
+      "id": 877,
+      "name": "morpeko-full-belly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png",
+      "types": [
+        "electric",
+        "dark"
+      ],
+      "totalStats": 436,
+      "grade": "R",
+      "pulledAt": "2026-12-24T08:09:02.173Z"
+    },
     {
       "id": 673,
       "name": "gogoat",
@@ -114,18 +127,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-22T03:34:28.341Z"
-    },
-    {
-      "id": 256,
-      "name": "combusken",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/256.png",
-      "types": [
-        "fire",
-        "fighting"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-21T22:49:06.916Z"
     }
   ],
   "pokemon": {
@@ -4844,10 +4845,10 @@
       "totalStats": 436,
       "grade": "R",
       "pulledAt": "2026-11-07T19:13:39.200Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T19:13:39.200Z",
-      "lastPulledAt": "2026-11-07T19:13:39.200Z"
+      "lastPulledAt": "2026-12-24T08:09:02.173Z"
     },
     "880": {
       "id": 880,
