@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 440,
-  "updatedAt": "2026-12-24T20:51:39.674Z",
+  "totalPulls": 441,
+  "updatedAt": "2026-12-25T01:00:04.630Z",
   "lastPull": {
-    "id": 813,
-    "name": "scorbunny",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png",
+    "id": 658,
+    "name": "greninja",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
     "types": [
-      "fire"
+      "water",
+      "dark"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-12-24T20:51:39.674Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-25T01:00:04.630Z"
   },
   "pulls": [
+    {
+      "id": 658,
+      "name": "greninja",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T01:00:04.630Z"
+    },
     {
       "id": 813,
       "name": "scorbunny",
@@ -116,17 +129,6 @@
       "totalStats": 483,
       "grade": "R",
       "pulledAt": "2026-12-22T22:29:47.053Z"
-    },
-    {
-      "id": 477,
-      "name": "dusknoir",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png",
-      "types": [
-        "ghost"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-22T17:42:54.920Z"
     }
   ],
   "pokemon": {
@@ -3439,10 +3441,10 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-18T22:39:38.279Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-18T22:39:38.279Z",
-      "lastPulledAt": "2026-12-18T22:39:38.279Z"
+      "lastPulledAt": "2026-12-25T01:00:04.630Z"
     },
     "661": {
       "id": 661,
