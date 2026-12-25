@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 443,
-  "updatedAt": "2026-12-25T15:08:12.948Z",
+  "totalPulls": 444,
+  "updatedAt": "2026-12-25T20:30:40.352Z",
   "lastPull": {
-    "id": 913,
-    "name": "quaxwell",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/913.png",
+    "id": 520,
+    "name": "tranquill",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png",
     "types": [
-      "water"
+      "normal",
+      "flying"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-12-25T15:08:12.948Z"
+    "totalStats": 358,
+    "grade": "N",
+    "pulledAt": "2026-12-25T20:30:40.352Z"
   },
   "pulls": [
+    {
+      "id": 520,
+      "name": "tranquill",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 358,
+      "grade": "N",
+      "pulledAt": "2026-12-25T20:30:40.352Z"
+    },
     {
       "id": 913,
       "name": "quaxwell",
@@ -117,18 +130,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-12-23T16:40:53.553Z"
-    },
-    {
-      "id": 946,
-      "name": "bramblin",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png",
-      "types": [
-        "grass",
-        "ghost"
-      ],
-      "totalStats": 275,
-      "grade": "N",
-      "pulledAt": "2026-12-23T09:12:04.742Z"
     }
   ],
   "pokemon": {
@@ -2718,6 +2719,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-27T13:38:19.980Z",
       "lastPulledAt": "2026-10-27T13:38:19.980Z"
+    },
+    "520": {
+      "id": 520,
+      "name": "tranquill",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 358,
+      "grade": "N",
+      "pulledAt": "2026-12-25T20:30:40.352Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T20:30:40.352Z",
+      "lastPulledAt": "2026-12-25T20:30:40.352Z"
     },
     "521": {
       "id": 521,
