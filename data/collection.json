@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 442,
-  "updatedAt": "2026-12-25T07:32:51.952Z",
+  "totalPulls": 443,
+  "updatedAt": "2026-12-25T15:08:12.948Z",
   "lastPull": {
-    "id": 473,
-    "name": "mamoswine",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
+    "id": 913,
+    "name": "quaxwell",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/913.png",
     "types": [
-      "ice",
-      "ground"
+      "water"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-25T07:32:51.952Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-25T15:08:12.948Z"
   },
   "pulls": [
+    {
+      "id": 913,
+      "name": "quaxwell",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/913.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-25T15:08:12.948Z"
+    },
     {
       "id": 473,
       "name": "mamoswine",
@@ -119,17 +129,6 @@
       "totalStats": 275,
       "grade": "N",
       "pulledAt": "2026-12-23T09:12:04.742Z"
-    },
-    {
-      "id": 916,
-      "name": "oinkologne-male",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/916.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 489,
-      "grade": "R",
-      "pulledAt": "2026-12-23T02:48:10.116Z"
     }
   ],
   "pokemon": {
@@ -5059,6 +5058,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-19T13:07:40.767Z",
       "lastPulledAt": "2026-12-19T13:07:40.767Z"
+    },
+    "913": {
+      "id": 913,
+      "name": "quaxwell",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/913.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-25T15:08:12.948Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T15:08:12.948Z",
+      "lastPulledAt": "2026-12-25T15:08:12.948Z"
     },
     "914": {
       "id": 914,
