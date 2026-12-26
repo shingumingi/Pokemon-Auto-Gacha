@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 446,
-  "updatedAt": "2026-12-26T06:34:19.783Z",
+  "totalPulls": 447,
+  "updatedAt": "2026-12-26T13:39:58.424Z",
   "lastPull": {
-    "id": 440,
-    "name": "happiny",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/440.png",
+    "id": 752,
+    "name": "araquanid",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
     "types": [
-      "normal"
+      "water",
+      "bug"
     ],
-    "totalStats": 220,
-    "grade": "N",
-    "pulledAt": "2026-12-26T06:34:19.783Z"
+    "totalStats": 454,
+    "grade": "R",
+    "pulledAt": "2026-12-26T13:39:58.424Z"
   },
   "pulls": [
+    {
+      "id": 752,
+      "name": "araquanid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
+      "types": [
+        "water",
+        "bug"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-26T13:39:58.424Z"
+    },
     {
       "id": 440,
       "name": "happiny",
@@ -118,17 +131,6 @@
       "totalStats": 436,
       "grade": "R",
       "pulledAt": "2026-12-24T08:09:02.173Z"
-    },
-    {
-      "id": 673,
-      "name": "gogoat",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 531,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T01:52:06.203Z"
     }
   ],
   "pokemon": {
@@ -4167,6 +4169,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T17:32:11.249Z",
       "lastPulledAt": "2026-09-27T17:32:11.249Z"
+    },
+    "752": {
+      "id": 752,
+      "name": "araquanid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
+      "types": [
+        "water",
+        "bug"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-26T13:39:58.424Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T13:39:58.424Z",
+      "lastPulledAt": "2026-12-26T13:39:58.424Z"
     },
     "755": {
       "id": 755,
