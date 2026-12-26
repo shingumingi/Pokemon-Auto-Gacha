@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 444,
-  "updatedAt": "2026-12-25T20:30:40.352Z",
+  "totalPulls": 445,
+  "updatedAt": "2026-12-26T00:31:03.932Z",
   "lastPull": {
-    "id": 520,
-    "name": "tranquill",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png",
+    "id": 251,
+    "name": "celebi",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png",
     "types": [
-      "normal",
-      "flying"
+      "psychic",
+      "grass"
     ],
-    "totalStats": 358,
-    "grade": "N",
-    "pulledAt": "2026-12-25T20:30:40.352Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-26T00:31:03.932Z"
   },
   "pulls": [
+    {
+      "id": 251,
+      "name": "celebi",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png",
+      "types": [
+        "psychic",
+        "grass"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-26T00:31:03.932Z"
+    },
     {
       "id": 520,
       "name": "tranquill",
@@ -118,18 +130,6 @@
       "totalStats": 280,
       "grade": "N",
       "pulledAt": "2026-12-23T21:37:23.630Z"
-    },
-    {
-      "id": 230,
-      "name": "kingdra",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/230.png",
-      "types": [
-        "water",
-        "dragon"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-12-23T16:40:53.553Z"
     }
   ],
   "pokemon": {
@@ -1489,10 +1489,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-09-26T23:12:09.200Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T23:12:09.200Z",
-      "lastPulledAt": "2026-09-26T23:12:09.200Z"
+      "lastPulledAt": "2026-12-26T00:31:03.932Z"
     },
     "255": {
       "id": 255,
