@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 453,
-  "updatedAt": "2026-12-27T19:13:24.499Z",
+  "totalPulls": 454,
+  "updatedAt": "2026-12-27T22:54:57.518Z",
   "lastPull": {
-    "id": 463,
-    "name": "lickilicky",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/463.png",
+    "id": 749,
+    "name": "mudbray",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
     "types": [
-      "normal"
+      "ground"
     ],
-    "totalStats": 515,
-    "grade": "SR",
-    "pulledAt": "2026-12-27T19:13:24.499Z"
+    "totalStats": 385,
+    "grade": "N",
+    "pulledAt": "2026-12-27T22:54:57.518Z"
   },
   "pulls": [
+    {
+      "id": 749,
+      "name": "mudbray",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-27T22:54:57.518Z"
+    },
     {
       "id": 463,
       "name": "lickilicky",
@@ -116,18 +127,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-26T00:31:03.932Z"
-    },
-    {
-      "id": 520,
-      "name": "tranquill",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 358,
-      "grade": "N",
-      "pulledAt": "2026-12-25T20:30:40.352Z"
     }
   ],
   "pokemon": {
@@ -4208,10 +4207,10 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-11-15T23:41:03.869Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-15T23:41:03.869Z",
-      "lastPulledAt": "2026-11-15T23:41:03.869Z"
+      "lastPulledAt": "2026-12-27T22:54:57.518Z"
     },
     "751": {
       "id": 751,
