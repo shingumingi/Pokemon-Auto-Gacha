@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-26T22:13:30.986Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-27T01:36:06.075Z",
   "lastPull": {
-    "id": 462,
-    "name": "magnezone",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
+    "id": 448,
+    "name": "lucario",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
     "types": [
-      "electric",
+      "fighting",
       "steel"
     ],
-    "totalStats": 535,
+    "totalStats": 525,
     "grade": "SR",
-    "pulledAt": "2026-12-26T22:13:30.986Z"
+    "pulledAt": "2026-12-27T01:36:06.075Z"
   },
   "pulls": [
+    {
+      "id": 448,
+      "name": "lucario",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T01:36:06.075Z"
+    },
     {
       "id": 462,
       "name": "magnezone",
@@ -119,17 +131,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-25T01:00:04.630Z"
-    },
-    {
-      "id": 813,
-      "name": "scorbunny",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-24T20:51:39.674Z"
     }
   ],
   "pokemon": {
@@ -2377,6 +2378,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-18T02:59:55.606Z",
       "lastPulledAt": "2026-11-18T02:59:55.606Z"
+    },
+    "448": {
+      "id": 448,
+      "name": "lucario",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T01:36:06.075Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T01:36:06.075Z",
+      "lastPulledAt": "2026-12-27T01:36:06.075Z"
     },
     "451": {
       "id": 451,
