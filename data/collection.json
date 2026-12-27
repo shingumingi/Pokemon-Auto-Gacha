@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 451,
-  "updatedAt": "2026-12-27T07:44:36.021Z",
+  "totalPulls": 452,
+  "updatedAt": "2026-12-27T14:49:39.746Z",
   "lastPull": {
-    "id": 1024,
-    "name": "terapagos",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
+    "id": 254,
+    "name": "sceptile",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
     "types": [
-      "normal"
+      "grass"
     ],
-    "totalStats": 450,
-    "grade": "R",
-    "pulledAt": "2026-12-27T07:44:36.021Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-27T14:49:39.746Z"
   },
   "pulls": [
+    {
+      "id": 254,
+      "name": "sceptile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T14:49:39.746Z"
+    },
     {
       "id": 1024,
       "name": "terapagos",
@@ -117,18 +128,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-25T15:08:12.948Z"
-    },
-    {
-      "id": 473,
-      "name": "mamoswine",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png",
-      "types": [
-        "ice",
-        "ground"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-25T07:32:51.952Z"
     }
   ],
   "pokemon": {
@@ -1492,6 +1491,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T23:12:09.200Z",
       "lastPulledAt": "2026-12-26T00:31:03.932Z"
+    },
+    "254": {
+      "id": 254,
+      "name": "sceptile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T14:49:39.746Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T14:49:39.746Z",
+      "lastPulledAt": "2026-12-27T14:49:39.746Z"
     },
     "255": {
       "id": 255,
