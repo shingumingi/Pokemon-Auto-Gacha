@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 450,
-  "updatedAt": "2026-12-27T01:36:06.075Z",
+  "totalPulls": 451,
+  "updatedAt": "2026-12-27T07:44:36.021Z",
   "lastPull": {
-    "id": 448,
-    "name": "lucario",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+    "id": 1024,
+    "name": "terapagos",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
     "types": [
-      "fighting",
-      "steel"
+      "normal"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-27T01:36:06.075Z"
+    "totalStats": 450,
+    "grade": "R",
+    "pulledAt": "2026-12-27T07:44:36.021Z"
   },
   "pulls": [
+    {
+      "id": 1024,
+      "name": "terapagos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2026-12-27T07:44:36.021Z"
+    },
     {
       "id": 448,
       "name": "lucario",
@@ -119,18 +129,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-25T07:32:51.952Z"
-    },
-    {
-      "id": 658,
-      "name": "greninja",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
-      "types": [
-        "water",
-        "dark"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-25T01:00:04.630Z"
     }
   ],
   "pokemon": {
@@ -5859,6 +5857,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-02T18:38:52.437Z",
       "lastPulledAt": "2026-11-06T22:05:32.494Z"
+    },
+    "1024": {
+      "id": 1024,
+      "name": "terapagos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2026-12-27T07:44:36.021Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T07:44:36.021Z",
+      "lastPulledAt": "2026-12-27T07:44:36.021Z"
     },
     "1025": {
       "id": 1025,
