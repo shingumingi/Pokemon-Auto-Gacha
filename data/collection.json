@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 452,
-  "updatedAt": "2026-12-27T14:49:39.746Z",
+  "totalPulls": 453,
+  "updatedAt": "2026-12-27T19:13:24.499Z",
   "lastPull": {
-    "id": 254,
-    "name": "sceptile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
+    "id": 463,
+    "name": "lickilicky",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/463.png",
     "types": [
-      "grass"
+      "normal"
     ],
-    "totalStats": 530,
+    "totalStats": 515,
     "grade": "SR",
-    "pulledAt": "2026-12-27T14:49:39.746Z"
+    "pulledAt": "2026-12-27T19:13:24.499Z"
   },
   "pulls": [
+    {
+      "id": 463,
+      "name": "lickilicky",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/463.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 515,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T19:13:24.499Z"
+    },
     {
       "id": 254,
       "name": "sceptile",
@@ -117,17 +128,6 @@
       "totalStats": 358,
       "grade": "N",
       "pulledAt": "2026-12-25T20:30:40.352Z"
-    },
-    {
-      "id": 913,
-      "name": "quaxwell",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/913.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-25T15:08:12.948Z"
     }
   ],
   "pokemon": {
@@ -2501,6 +2501,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-26T22:13:30.986Z",
       "lastPulledAt": "2026-12-26T22:13:30.986Z"
+    },
+    "463": {
+      "id": 463,
+      "name": "lickilicky",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/463.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 515,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T19:13:24.499Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T19:13:24.499Z",
+      "lastPulledAt": "2026-12-27T19:13:24.499Z"
     },
     "466": {
       "id": 466,
