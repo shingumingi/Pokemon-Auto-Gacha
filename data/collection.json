@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 454,
-  "updatedAt": "2026-12-27T22:54:57.518Z",
+  "totalPulls": 455,
+  "updatedAt": "2026-12-28T02:36:05.794Z",
   "lastPull": {
-    "id": 749,
-    "name": "mudbray",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
+    "id": 627,
+    "name": "rufflet",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png",
     "types": [
-      "ground"
+      "normal",
+      "flying"
     ],
-    "totalStats": 385,
+    "totalStats": 350,
     "grade": "N",
-    "pulledAt": "2026-12-27T22:54:57.518Z"
+    "pulledAt": "2026-12-28T02:36:05.794Z"
   },
   "pulls": [
+    {
+      "id": 627,
+      "name": "rufflet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 350,
+      "grade": "N",
+      "pulledAt": "2026-12-28T02:36:05.794Z"
+    },
     {
       "id": 749,
       "name": "mudbray",
@@ -115,18 +128,6 @@
       "totalStats": 220,
       "grade": "N",
       "pulledAt": "2026-12-26T06:34:19.783Z"
-    },
-    {
-      "id": 251,
-      "name": "celebi",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png",
-      "types": [
-        "psychic",
-        "grass"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-26T00:31:03.932Z"
     }
   ],
   "pokemon": {
@@ -3376,10 +3377,10 @@
       "totalStats": 350,
       "grade": "N",
       "pulledAt": "2026-09-16T01:41:03.317Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T01:41:03.317Z",
-      "lastPulledAt": "2026-09-16T01:41:03.317Z"
+      "lastPulledAt": "2026-12-28T02:36:05.794Z"
     },
     "630": {
       "id": 630,
