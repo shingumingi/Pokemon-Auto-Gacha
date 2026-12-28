@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 455,
-  "updatedAt": "2026-12-28T02:36:05.794Z",
+  "totalPulls": 456,
+  "updatedAt": "2026-12-28T10:18:49.078Z",
   "lastPull": {
-    "id": 627,
-    "name": "rufflet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png",
+    "id": 674,
+    "name": "pancham",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png",
     "types": [
-      "normal",
-      "flying"
+      "fighting"
     ],
-    "totalStats": 350,
+    "totalStats": 348,
     "grade": "N",
-    "pulledAt": "2026-12-28T02:36:05.794Z"
+    "pulledAt": "2026-12-28T10:18:49.078Z"
   },
   "pulls": [
+    {
+      "id": 674,
+      "name": "pancham",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 348,
+      "grade": "N",
+      "pulledAt": "2026-12-28T10:18:49.078Z"
+    },
     {
       "id": 627,
       "name": "rufflet",
@@ -117,17 +127,6 @@
       "totalStats": 454,
       "grade": "R",
       "pulledAt": "2026-12-26T13:39:58.424Z"
-    },
-    {
-      "id": 440,
-      "name": "happiny",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/440.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 220,
-      "grade": "N",
-      "pulledAt": "2026-12-26T06:34:19.783Z"
     }
   ],
   "pokemon": {
@@ -3631,6 +3630,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-24T01:52:06.203Z",
       "lastPulledAt": "2026-12-24T01:52:06.203Z"
+    },
+    "674": {
+      "id": 674,
+      "name": "pancham",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 348,
+      "grade": "N",
+      "pulledAt": "2026-12-28T10:18:49.078Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T10:18:49.078Z",
+      "lastPulledAt": "2026-12-28T10:18:49.078Z"
     },
     "675": {
       "id": 675,
