@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 457,
-  "updatedAt": "2026-12-28T20:54:28.596Z",
+  "totalPulls": 458,
+  "updatedAt": "2026-12-29T03:23:52.052Z",
   "lastPull": {
-    "id": 213,
-    "name": "shuckle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/213.png",
+    "id": 791,
+    "name": "solgaleo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png",
     "types": [
-      "bug",
-      "rock"
+      "psychic",
+      "steel"
     ],
-    "totalStats": 505,
-    "grade": "SR",
-    "pulledAt": "2026-12-28T20:54:28.596Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-12-29T03:23:52.052Z"
   },
   "pulls": [
+    {
+      "id": 791,
+      "name": "solgaleo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png",
+      "types": [
+        "psychic",
+        "steel"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-29T03:23:52.052Z"
+    },
     {
       "id": 213,
       "name": "shuckle",
@@ -117,17 +129,6 @@
       "totalStats": 535,
       "grade": "SR",
       "pulledAt": "2026-12-26T22:13:30.986Z"
-    },
-    {
-      "id": 789,
-      "name": "cosmog",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 200,
-      "grade": "N",
-      "pulledAt": "2026-12-26T18:22:58.932Z"
     }
   ],
   "pokemon": {
@@ -4490,10 +4491,10 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-11-25T23:26:40.707Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-25T23:26:40.707Z",
-      "lastPulledAt": "2026-11-25T23:26:40.707Z"
+      "lastPulledAt": "2026-12-29T03:23:52.052Z"
     },
     "793": {
       "id": 793,
