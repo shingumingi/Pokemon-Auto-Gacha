@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 462,
-  "updatedAt": "2026-12-30T06:49:51.414Z",
+  "totalPulls": 463,
+  "updatedAt": "2026-12-30T14:45:04.184Z",
   "lastPull": {
-    "id": 157,
-    "name": "typhlosion",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
+    "id": 378,
+    "name": "regice",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/378.png",
     "types": [
-      "fire"
+      "ice"
     ],
-    "totalStats": 534,
+    "totalStats": 580,
     "grade": "SR",
-    "pulledAt": "2026-12-30T06:49:51.414Z"
+    "pulledAt": "2026-12-30T14:45:04.184Z"
   },
   "pulls": [
+    {
+      "id": 378,
+      "name": "regice",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/378.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-30T14:45:04.184Z"
+    },
     {
       "id": 157,
       "name": "typhlosion",
@@ -118,17 +129,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-27T22:54:57.518Z"
-    },
-    {
-      "id": 463,
-      "name": "lickilicky",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/463.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 515,
-      "grade": "SR",
-      "pulledAt": "2026-12-27T19:13:24.499Z"
     }
   ],
   "pokemon": {
@@ -2109,10 +2109,10 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-11-03T15:53:38.053Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-03T15:53:38.053Z",
-      "lastPulledAt": "2026-11-03T15:53:38.053Z"
+      "lastPulledAt": "2026-12-30T14:45:04.184Z"
     },
     "382": {
       "id": 382,
