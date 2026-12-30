@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 461,
-  "updatedAt": "2026-12-30T00:18:29.033Z",
+  "totalPulls": 462,
+  "updatedAt": "2026-12-30T06:49:51.414Z",
   "lastPull": {
-    "id": 593,
-    "name": "jellicent-male",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
+    "id": 157,
+    "name": "typhlosion",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
     "types": [
-      "water",
-      "ghost"
+      "fire"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-30T00:18:29.033Z"
+    "totalStats": 534,
+    "grade": "SR",
+    "pulledAt": "2026-12-30T06:49:51.414Z"
   },
   "pulls": [
+    {
+      "id": 157,
+      "name": "typhlosion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 534,
+      "grade": "SR",
+      "pulledAt": "2026-12-30T06:49:51.414Z"
+    },
     {
       "id": 593,
       "name": "jellicent-male",
@@ -119,17 +129,6 @@
       "totalStats": 515,
       "grade": "SR",
       "pulledAt": "2026-12-27T19:13:24.499Z"
-    },
-    {
-      "id": 254,
-      "name": "sceptile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-27T14:49:39.746Z"
     }
   ],
   "pokemon": {
@@ -905,6 +904,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T16:05:18.851Z",
       "lastPulledAt": "2026-10-31T08:40:01.771Z"
+    },
+    "157": {
+      "id": 157,
+      "name": "typhlosion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 534,
+      "grade": "SR",
+      "pulledAt": "2026-12-30T06:49:51.414Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T06:49:51.414Z",
+      "lastPulledAt": "2026-12-30T06:49:51.414Z"
     },
     "159": {
       "id": 159,
