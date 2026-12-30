@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 460,
-  "updatedAt": "2026-12-29T18:59:34.798Z",
+  "totalPulls": 461,
+  "updatedAt": "2026-12-30T00:18:29.033Z",
   "lastPull": {
-    "id": 259,
-    "name": "marshtomp",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/259.png",
+    "id": 593,
+    "name": "jellicent-male",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
     "types": [
       "water",
-      "ground"
+      "ghost"
     ],
-    "totalStats": 405,
+    "totalStats": 480,
     "grade": "R",
-    "pulledAt": "2026-12-29T18:59:34.798Z"
+    "pulledAt": "2026-12-30T00:18:29.033Z"
   },
   "pulls": [
+    {
+      "id": 593,
+      "name": "jellicent-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-30T00:18:29.033Z"
+    },
     {
       "id": 259,
       "name": "marshtomp",
@@ -118,17 +130,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-27T14:49:39.746Z"
-    },
-    {
-      "id": 1024,
-      "name": "terapagos",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 450,
-      "grade": "R",
-      "pulledAt": "2026-12-27T07:44:36.021Z"
     }
   ],
   "pokemon": {
@@ -3228,6 +3229,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T22:35:09.830Z",
       "lastPulledAt": "2026-09-25T22:35:09.830Z"
+    },
+    "593": {
+      "id": 593,
+      "name": "jellicent-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-30T00:18:29.033Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T00:18:29.033Z",
+      "lastPulledAt": "2026-12-30T00:18:29.033Z"
     },
     "596": {
       "id": 596,
