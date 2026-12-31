@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 466,
-  "updatedAt": "2026-12-31T08:25:18.793Z",
+  "totalPulls": 467,
+  "updatedAt": "2026-12-31T16:36:58.758Z",
   "lastPull": {
-    "id": 257,
-    "name": "blaziken",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png",
+    "id": 716,
+    "name": "xerneas",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png",
     "types": [
-      "fire",
-      "fighting"
+      "fairy"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-31T08:25:18.793Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-12-31T16:36:58.758Z"
   },
   "pulls": [
+    {
+      "id": 716,
+      "name": "xerneas",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-31T16:36:58.758Z"
+    },
     {
       "id": 257,
       "name": "blaziken",
@@ -120,18 +130,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-12-29T03:23:52.052Z"
-    },
-    {
-      "id": 213,
-      "name": "shuckle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/213.png",
-      "types": [
-        "bug",
-        "rock"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-28T20:54:28.596Z"
     }
   ],
   "pokemon": {
@@ -4044,6 +4042,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-20T18:15:23.923Z",
       "lastPulledAt": "2026-12-20T18:15:23.923Z"
+    },
+    "716": {
+      "id": 716,
+      "name": "xerneas",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-31T16:36:58.758Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T16:36:58.758Z",
+      "lastPulledAt": "2026-12-31T16:36:58.758Z"
     },
     "717": {
       "id": 717,
