@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 467,
-  "updatedAt": "2026-12-31T16:36:58.758Z",
+  "totalPulls": 468,
+  "updatedAt": "2026-12-31T22:10:43.414Z",
   "lastPull": {
-    "id": 716,
-    "name": "xerneas",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png",
+    "id": 870,
+    "name": "falinks",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png",
     "types": [
-      "fairy"
+      "fighting"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-31T16:36:58.758Z"
+    "totalStats": 470,
+    "grade": "R",
+    "pulledAt": "2026-12-31T22:10:43.414Z"
   },
   "pulls": [
+    {
+      "id": 870,
+      "name": "falinks",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-31T22:10:43.414Z"
+    },
     {
       "id": 716,
       "name": "xerneas",
@@ -118,18 +129,6 @@
       "totalStats": 515,
       "grade": "SR",
       "pulledAt": "2026-12-29T11:26:52.728Z"
-    },
-    {
-      "id": 791,
-      "name": "solgaleo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png",
-      "types": [
-        "psychic",
-        "steel"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-29T03:23:52.052Z"
     }
   ],
   "pokemon": {
@@ -5066,10 +5065,10 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-10-10T12:49:16.759Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T12:49:16.759Z",
-      "lastPulledAt": "2026-12-22T03:34:28.341Z"
+      "lastPulledAt": "2026-12-31T22:10:43.414Z"
     },
     "872": {
       "id": 872,
