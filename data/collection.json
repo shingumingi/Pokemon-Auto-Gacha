@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 465,
-  "updatedAt": "2026-12-31T01:28:30.208Z",
+  "totalPulls": 466,
+  "updatedAt": "2026-12-31T08:25:18.793Z",
   "lastPull": {
-    "id": 845,
-    "name": "cramorant",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png",
+    "id": 257,
+    "name": "blaziken",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png",
     "types": [
-      "flying",
-      "water"
+      "fire",
+      "fighting"
     ],
-    "totalStats": 475,
-    "grade": "R",
-    "pulledAt": "2026-12-31T01:28:30.208Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-31T08:25:18.793Z"
   },
   "pulls": [
+    {
+      "id": 257,
+      "name": "blaziken",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T08:25:18.793Z"
+    },
     {
       "id": 845,
       "name": "cramorant",
@@ -120,17 +132,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-28T20:54:28.596Z"
-    },
-    {
-      "id": 674,
-      "name": "pancham",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 348,
-      "grade": "N",
-      "pulledAt": "2026-12-28T10:18:49.078Z"
     }
   ],
   "pokemon": {
@@ -1587,6 +1588,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-17T14:18:23.070Z",
       "lastPulledAt": "2026-12-21T22:49:06.916Z"
+    },
+    "257": {
+      "id": 257,
+      "name": "blaziken",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T08:25:18.793Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T08:25:18.793Z",
+      "lastPulledAt": "2026-12-31T08:25:18.793Z"
     },
     "259": {
       "id": 259,
