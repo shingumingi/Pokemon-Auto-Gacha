@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 471,
-  "updatedAt": "2027-01-01T18:19:16.597Z",
+  "totalPulls": 472,
+  "updatedAt": "2027-01-01T23:51:56.350Z",
   "lastPull": {
-    "id": 868,
-    "name": "milcery",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
+    "id": 507,
+    "name": "herdier",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png",
     "types": [
-      "fairy"
+      "normal"
     ],
-    "totalStats": 270,
+    "totalStats": 370,
     "grade": "N",
-    "pulledAt": "2027-01-01T18:19:16.597Z"
+    "pulledAt": "2027-01-01T23:51:56.350Z"
   },
   "pulls": [
+    {
+      "id": 507,
+      "name": "herdier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 370,
+      "grade": "N",
+      "pulledAt": "2027-01-01T23:51:56.350Z"
+    },
     {
       "id": 868,
       "name": "milcery",
@@ -115,17 +126,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-30T14:45:04.184Z"
-    },
-    {
-      "id": 157,
-      "name": "typhlosion",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 534,
-      "grade": "SR",
-      "pulledAt": "2026-12-30T06:49:51.414Z"
     }
   ],
   "pokemon": {
@@ -2825,6 +2825,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T14:06:21.500Z",
       "lastPulledAt": "2026-09-29T14:06:21.500Z"
+    },
+    "507": {
+      "id": 507,
+      "name": "herdier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 370,
+      "grade": "N",
+      "pulledAt": "2027-01-01T23:51:56.350Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T23:51:56.350Z",
+      "lastPulledAt": "2027-01-01T23:51:56.350Z"
     },
     "508": {
       "id": 508,
