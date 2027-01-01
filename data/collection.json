@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 468,
-  "updatedAt": "2026-12-31T22:10:43.414Z",
+  "totalPulls": 469,
+  "updatedAt": "2027-01-01T02:46:41.792Z",
   "lastPull": {
-    "id": 870,
-    "name": "falinks",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png",
+    "id": 66,
+    "name": "machop",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
     "types": [
       "fighting"
     ],
-    "totalStats": 470,
-    "grade": "R",
-    "pulledAt": "2026-12-31T22:10:43.414Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2027-01-01T02:46:41.792Z"
   },
   "pulls": [
+    {
+      "id": 66,
+      "name": "machop",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2027-01-01T02:46:41.792Z"
+    },
     {
       "id": 870,
       "name": "falinks",
@@ -117,18 +128,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-29T18:59:34.798Z"
-    },
-    {
-      "id": 142,
-      "name": "aerodactyl",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png",
-      "types": [
-        "rock",
-        "flying"
-      ],
-      "totalStats": 515,
-      "grade": "SR",
-      "pulledAt": "2026-12-29T11:26:52.728Z"
     }
   ],
   "pokemon": {
@@ -464,10 +463,10 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-09-19T17:21:02.180Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T17:21:02.180Z",
-      "lastPulledAt": "2026-09-19T17:21:02.180Z"
+      "lastPulledAt": "2027-01-01T02:46:41.792Z"
     },
     "68": {
       "id": 68,
