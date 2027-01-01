@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 470,
-  "updatedAt": "2027-01-01T10:19:04.083Z",
+  "totalPulls": 471,
+  "updatedAt": "2027-01-01T18:19:16.597Z",
   "lastPull": {
-    "id": 24,
-    "name": "arbok",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+    "id": 868,
+    "name": "milcery",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
     "types": [
-      "poison"
+      "fairy"
     ],
-    "totalStats": 448,
-    "grade": "R",
-    "pulledAt": "2027-01-01T10:19:04.083Z"
+    "totalStats": 270,
+    "grade": "N",
+    "pulledAt": "2027-01-01T18:19:16.597Z"
   },
   "pulls": [
+    {
+      "id": 868,
+      "name": "milcery",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2027-01-01T18:19:16.597Z"
+    },
     {
       "id": 24,
       "name": "arbok",
@@ -115,18 +126,6 @@
       "totalStats": 534,
       "grade": "SR",
       "pulledAt": "2026-12-30T06:49:51.414Z"
-    },
-    {
-      "id": 593,
-      "name": "jellicent-male",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
-      "types": [
-        "water",
-        "ghost"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-30T00:18:29.033Z"
     }
   ],
   "pokemon": {
@@ -5067,6 +5066,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T11:04:09.506Z",
       "lastPulledAt": "2026-09-21T11:04:09.506Z"
+    },
+    "868": {
+      "id": 868,
+      "name": "milcery",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2027-01-01T18:19:16.597Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T18:19:16.597Z",
+      "lastPulledAt": "2027-01-01T18:19:16.597Z"
     },
     "870": {
       "id": 870,
