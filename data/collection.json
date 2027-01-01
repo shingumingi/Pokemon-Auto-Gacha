@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 469,
-  "updatedAt": "2027-01-01T02:46:41.792Z",
+  "totalPulls": 470,
+  "updatedAt": "2027-01-01T10:19:04.083Z",
   "lastPull": {
-    "id": 66,
-    "name": "machop",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+    "id": 24,
+    "name": "arbok",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
     "types": [
-      "fighting"
+      "poison"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2027-01-01T02:46:41.792Z"
+    "totalStats": 448,
+    "grade": "R",
+    "pulledAt": "2027-01-01T10:19:04.083Z"
   },
   "pulls": [
+    {
+      "id": 24,
+      "name": "arbok",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 448,
+      "grade": "R",
+      "pulledAt": "2027-01-01T10:19:04.083Z"
+    },
     {
       "id": 66,
       "name": "machop",
@@ -116,18 +127,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-30T00:18:29.033Z"
-    },
-    {
-      "id": 259,
-      "name": "marshtomp",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/259.png",
-      "types": [
-        "water",
-        "ground"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-29T18:59:34.798Z"
     }
   ],
   "pokemon": {
@@ -268,6 +267,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T20:13:13.816Z",
       "lastPulledAt": "2026-11-20T22:43:58.444Z"
+    },
+    "24": {
+      "id": 24,
+      "name": "arbok",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 448,
+      "grade": "R",
+      "pulledAt": "2027-01-01T10:19:04.083Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T10:19:04.083Z",
+      "lastPulledAt": "2027-01-01T10:19:04.083Z"
     },
     "36": {
       "id": 36,
