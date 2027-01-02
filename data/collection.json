@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 473,
-  "updatedAt": "2027-01-02T04:30:27.028Z",
+  "totalPulls": 474,
+  "updatedAt": "2027-01-02T11:43:35.656Z",
   "lastPull": {
-    "id": 978,
-    "name": "tatsugiri-curly",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/978.png",
+    "id": 543,
+    "name": "venipede",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/543.png",
     "types": [
-      "dragon",
-      "water"
+      "bug",
+      "poison"
     ],
-    "totalStats": 475,
-    "grade": "R",
-    "pulledAt": "2027-01-02T04:30:27.028Z"
+    "totalStats": 260,
+    "grade": "N",
+    "pulledAt": "2027-01-02T11:43:35.656Z"
   },
   "pulls": [
+    {
+      "id": 543,
+      "name": "venipede",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/543.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 260,
+      "grade": "N",
+      "pulledAt": "2027-01-02T11:43:35.656Z"
+    },
     {
       "id": 978,
       "name": "tatsugiri-curly",
@@ -116,18 +128,6 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-12-31T01:28:30.208Z"
-    },
-    {
-      "id": 121,
-      "name": "starmie",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png",
-      "types": [
-        "water",
-        "psychic"
-      ],
-      "totalStats": 520,
-      "grade": "SR",
-      "pulledAt": "2026-12-30T20:55:35.168Z"
     }
   ],
   "pokemon": {
@@ -3057,6 +3057,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-02T12:50:32.192Z",
       "lastPulledAt": "2026-10-02T12:50:32.192Z"
+    },
+    "543": {
+      "id": 543,
+      "name": "venipede",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/543.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 260,
+      "grade": "N",
+      "pulledAt": "2027-01-02T11:43:35.656Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T11:43:35.656Z",
+      "lastPulledAt": "2027-01-02T11:43:35.656Z"
     },
     "545": {
       "id": 545,
